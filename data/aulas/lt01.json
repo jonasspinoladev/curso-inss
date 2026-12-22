@@ -1,0 +1,130 @@
+{
+ "id": "lt01",
+ "titulo": "Imposto de Renda: princípios e critérios",
+ "disciplina": "Legislação Tributária",
+ "modulo": "Módulo 1 · Renda",
+ "atualizado": "21/12/2026",
+ "html": "<div class=\"box\"><b>Objetivo da aula</b>Ao final, você vai saber quais princípios da Constituição orientam o Imposto de Renda, o que é renda, o que é provento, quando a renda está disponível e por que o acréscimo patrimonial decide quase todas as questões. Corresponde aos itens 1.1 e 1.2 do edital.</div>\n<h2>1. O Imposto de Renda na Constituição</h2>\n<p>O imposto sobre a renda e proventos de qualquer natureza é da <strong>competência da União</strong> (art. 153, III). O § 2º, I, manda aplicar três critérios:</p>\n<div class=\"tablewrap\"><table>\n<tr><th>Critério</th><th>Pergunta que ele responde</th><th>Ideia</th></tr>\n<tr><td><strong>Generalidade</strong></td><td>Quem paga?</td><td>Todas as pessoas que tenham renda, sem privilégio por cargo ou profissão</td></tr>\n<tr><td><strong>Universalidade</strong></td><td>Sobre o quê?</td><td>Todas as rendas e proventos, de qualquer origem</td></tr>\n<tr><td><strong>Progressividade</strong></td><td>Quanto?</td><td>A alíquota aumenta conforme aumenta a base de cálculo</td></tr>\n</table></div>\n<div class=\"box memo\"><b>Para memorizar</b><strong>G</strong>eneralidade = <strong>G</strong>ente. <strong>U</strong>niversalidade = <strong>U</strong>niverso de rendas. <strong>P</strong>rogressividade = <strong>P</strong>ercentual que sobe.</div>\n<h3>Outras regras constitucionais</h3>\n<ul>\n<li><strong>Legalidade (art. 150, I):</strong> só lei pode instituir ou aumentar o imposto. O IR não está entre os impostos cuja alíquota o Executivo pode alterar por ato próprio.</li>\n<li><strong>Anterioridade anual (art. 150, III, b):</strong> o aumento só vale no exercício seguinte ao da publicação da lei.</li>\n<li><strong>Noventena (art. 150, III, c):</strong> o IR é <strong>exceção</strong>. Uma lei publicada em dezembro pode aumentar o IR já em janeiro (art. 150, § 1º).</li>\n<li><strong>Capacidade contributiva (art. 145, § 1º):</strong> sempre que possível, impostos têm caráter pessoal e são graduados pela capacidade econômica.</li>\n<li><strong>Isonomia (art. 150, II):</strong> é proibida distinção por ocupação profissional ou função.</li>\n<li><strong>IR retido por Estados e Municípios (arts. 157, I, e 158, I):</strong> pertence a eles o imposto retido na fonte sobre rendimentos que pagarem. A competência para legislar continua sendo da União.</li>\n</ul>\n<div class=\"box trap\"><b>Pegadinha</b>IR respeita a anterioridade <strong>anual</strong>, mas não a <strong>nonagesimal</strong>. Com o IPI é o contrário: respeita a nonagesimal, mas não a anual.</div>\n<p>A antiga <strong>Súmula 584 do STF</strong> admitia aplicar aos rendimentos do ano-base a lei vigente no exercício da declaração. Ela foi <strong>cancelada</strong> em 2020, por ser incompatível com a irretroatividade e a anterioridade.</p>\n<h2>2. Renda e proventos: o conceito</h2>\n<p>O art. 43 do Código Tributário Nacional (CTN) separa duas categorias:</p>\n<div class=\"tablewrap\"><table>\n<tr><th>Categoria</th><th>O que é</th><th>Exemplos</th></tr>\n<tr><td><strong>Renda</strong> (inciso I)</td><td>Produto do capital, do trabalho ou da combinação dos dois</td><td>Aluguel e juros (capital); salário (trabalho); lucro da empresa (os dois)</td></tr>\n<tr><td><strong>Proventos</strong> (inciso II)</td><td>Outros acréscimos patrimoniais, que não são renda</td><td>Aposentadoria, prêmio de loteria, acréscimo patrimonial não justificado</td></tr>\n</table></div>\n<p>Pelo § 1º, a incidência <strong>não depende</strong> do nome do rendimento, da localização, da condição jurídica ou nacionalidade da fonte, nem da origem ou da forma de recebimento. Chamar um salário de “ajuda de custo” não afasta o imposto.</p>\n<p>Pelo § 2º, quando a renda vem do exterior, a <strong>lei</strong> define as condições e o momento em que ela se torna disponível.</p>\n<h3>Quem paga e sobre qual valor</h3>\n<ul>\n<li><strong>Base de cálculo (art. 44):</strong> o montante <strong>real, arbitrado ou presumido</strong> da renda ou dos proventos.</li>\n<li><strong>Contribuinte (art. 45):</strong> o titular da disponibilidade. A lei pode incluir o possuidor dos bens que produzem a renda.</li>\n<li><strong>Fonte pagadora:</strong> a lei pode torná-la <strong>responsável</strong> por reter e recolher. Ela não vira contribuinte.</li>\n</ul>\n<h2>3. Disponibilidade econômica ou jurídica</h2>\n<p>O fato gerador é a <strong>aquisição da disponibilidade</strong> econômica <strong>ou</strong> jurídica. Basta uma delas.</p>\n<div class=\"tablewrap\"><table>\n<tr><th>Tipo</th><th>Quando ocorre</th><th>Exemplo</th></tr>\n<tr><td><strong>Econômica</strong></td><td>A renda já entrou na esfera de quem a recebe</td><td>Pedro recebeu o aluguel em dinheiro</td></tr>\n<tr><td><strong>Jurídica</strong></td><td>Existe o direito definitivo à renda, com título para exigi-la, mesmo sem o dinheiro em mãos</td><td>A empresa entregou a mercadoria e tem direito ao preço, a receber em 60 dias</td></tr>\n</table></div>\n<p>A mera <strong>expectativa de direito</strong> não gera imposto. Um bônus que ainda depende de meta futura não está disponível.</p>\n<div class=\"box memo\"><b>Ligação com os regimes</b>Como regra, a pessoa física segue o <strong>regime de caixa</strong> (quando recebe). A empresa no lucro real segue a <strong>competência</strong> (quando ganha o direito). Os detalhes ficam para LT03 e LT04.</div>\n<h2>4. Acréscimo patrimonial: o teste decisivo</h2>\n<p>Diante de qualquer verba, pergunte: <strong>o patrimônio aumentou, ou só foi recomposto?</strong> Indenização por <strong>dano emergente</strong> repõe perda: não há renda. <strong>Lucros cessantes</strong> substituem o que a pessoa ganharia: podem ser tributados.</p>\n<div class=\"tablewrap\"><table>\n<tr><th>Verba</th><th>Incide IR?</th><th>Base</th></tr>\n<tr><td>Dano moral</td><td>Não</td><td>Súmula 498 do STJ</td></tr>\n<tr><td>Férias não gozadas por necessidade do serviço</td><td>Não</td><td>Súmula 125 do STJ</td></tr>\n<tr><td>Indenização de programa de demissão voluntária</td><td>Não</td><td>Súmula 215 do STJ</td></tr>\n<tr><td>Horas extraordinárias, mesmo por acordo coletivo</td><td><strong>Sim</strong></td><td>Súmula 463 do STJ</td></tr>\n<tr><td>Selic recebida na devolução de tributo pago a mais (IRPJ e CSLL)</td><td>Não</td><td>STF, Tema 962</td></tr>\n<tr><td>Juros de mora por atraso no pagamento de salário</td><td>Não</td><td>STF, Tema 808</td></tr>\n<tr><td>Pensão alimentícia do direito de família, para quem recebe</td><td>Não</td><td>STF, ADI 5422</td></tr>\n</table></div>\n<div class=\"box trap\"><b>Pegadinha</b>“Toda verba chamada de indenização está livre do IR” é <strong>falso</strong>. O nome não importa (art. 43, § 1º). O que importa é haver ou não acréscimo patrimonial.</div>\n<h3>E a renda de atividade ilícita?</h3>\n<p>Também é tributada. O art. 118 do CTN manda interpretar o fato gerador sem considerar a validade jurídica dos atos. É o princípio <strong>pecunia non olet</strong> (“o dinheiro não tem cheiro”). O imposto não é castigo: ele alcança a renda, não o crime.</p>\n<h2>5. Resumo para revisão</h2>\n<ul>\n<li>GUP: generalidade (pessoas), universalidade (rendas), progressividade (alíquotas).</li>\n<li>Segue a anterioridade anual e é exceção à noventena.</li>\n<li>Renda = capital, trabalho ou os dois. Proventos = demais acréscimos.</li>\n<li>Fato gerador = aquisição da disponibilidade econômica <strong>ou</strong> jurídica.</li>\n<li>Base = montante real, arbitrado ou presumido.</li>\n<li>Sem acréscimo patrimonial, não há IR.</li>\n</ul>\n<details><summary>Treino de discursiva: tente responder em 10 linhas</summary><p>Uma empresa recebeu de volta um tributo pago a mais, corrigido pela Selic. Explique se há IRPJ sobre a Selic. Pontos esperados: conceito do art. 43 do CTN; exigência de acréscimo patrimonial; Selic como recomposição de perda (dano emergente); tese do STF no Tema 962.</p></details>",
+ "questoes": [
+  {
+   "t": "A Constituição determina que o imposto sobre a renda seja informado por três critérios. São eles:",
+   "o": [
+    "seletividade, não cumulatividade e progressividade",
+    "generalidade, universalidade e progressividade",
+    "generalidade, seletividade e proporcionalidade",
+    "universalidade, não cumulatividade e capacidade contributiva",
+    "pessoalidade, seletividade e regressividade"
+   ],
+   "a": 1,
+   "c": "Art. 153, § 2º, I, da Constituição. Seletividade e não cumulatividade são características do IPI."
+  },
+  {
+   "t": "Uma lei publicada em 20 de dezembro de 2026 aumentou a alíquota do imposto de renda, sem fixar data especial de vigência dos seus efeitos. Considerando apenas as regras constitucionais de anterioridade, o aumento pode alcançar fatos geradores ocorridos a partir de:",
+   "o": [
+    "20 de dezembro de 2026, pois o IR é exceção às duas anterioridades",
+    "noventa dias após a publicação, pois o IR segue só a noventena",
+    "1º de janeiro de 2028, pois o IR exige um exercício completo de intervalo",
+    "1º de janeiro de 2027, pois o IR segue a anterioridade anual e é exceção à noventena",
+    "noventa dias contados de 1º de janeiro de 2027, pois as duas regras se somam"
+   ],
+   "a": 3,
+   "c": "O IR respeita a anterioridade anual (art. 150, III, b), mas está fora da noventena (art. 150, § 1º). Por isso, o aumento de dezembro pode valer em janeiro."
+  },
+  {
+   "t": "A regra segundo a qual todas as rendas e proventos, qualquer que seja sua origem, devem ser alcançados pelo imposto de renda expressa o critério da:",
+   "o": [
+    "universalidade",
+    "generalidade",
+    "progressividade",
+    "seletividade",
+    "legalidade"
+   ],
+   "a": 0,
+   "c": "Universalidade trata das rendas. Generalidade trata das pessoas."
+  },
+  {
+   "t": "De acordo com o Código Tributário Nacional, o fato gerador do imposto de renda é a aquisição da disponibilidade:",
+   "o": [
+    "econômica e jurídica, sempre cumulativamente",
+    "financeira, comprovada por depósito bancário",
+    "econômica ou jurídica de renda ou de proventos de qualquer natureza",
+    "jurídica, sendo irrelevante a disponibilidade econômica",
+    "econômica de renda recebida exclusivamente em dinheiro"
+   ],
+   "a": 2,
+   "c": "Art. 43 do CTN: econômica OU jurídica. Basta uma delas."
+  },
+  {
+   "t": "Uma empresa entregou mercadorias em novembro e adquiriu o direito definitivo de receber o preço em 60 dias. Em novembro, antes do pagamento, há:",
+   "o": [
+    "mera expectativa de direito, sem qualquer disponibilidade",
+    "disponibilidade jurídica, pois já existe direito definitivo ao preço",
+    "disponibilidade econômica, pois o dinheiro já ingressou no caixa",
+    "provento de qualquer natureza, por não haver capital nem trabalho",
+    "isenção, até que o comprador faça o pagamento"
+   ],
+   "a": 1,
+   "c": "O direito definitivo ao preço caracteriza a disponibilidade jurídica, mesmo sem dinheiro em caixa."
+  },
+  {
+   "t": "Sobre a base de cálculo do imposto de renda, o CTN estabelece que ela é o montante:",
+   "o": [
+    "bruto recebido, vedada qualquer dedução",
+    "real, vedados o arbitramento e a presunção",
+    "presumido, em todos os casos",
+    "definido livremente pela autoridade fiscal",
+    "real, arbitrado ou presumido, da renda ou dos proventos tributáveis"
+   ],
+   "a": 4,
+   "c": "Art. 44 do CTN. As três formas aparecem no lucro real, no presumido e no arbitrado."
+  },
+  {
+   "t": "Um servidor recebeu quatro valores. Assinale aquele sobre o qual incide imposto de renda, segundo súmula do STJ:",
+   "o": [
+    "indenização por dano moral",
+    "indenização por adesão a programa de demissão voluntária",
+    "pagamento de horas extraordinárias previsto em acordo coletivo",
+    "férias não gozadas por necessidade do serviço",
+    "nenhum dos valores, pois todos têm natureza indenizatória"
+   ],
+   "a": 2,
+   "c": "Súmula 463 do STJ: incide IR sobre horas extraordinárias, ainda que decorrentes de acordo coletivo. As demais verbas estão livres (Súmulas 498, 215 e 125)."
+  },
+  {
+   "t": "Uma empresa obteve a devolução de tributo pago a mais, acrescida da taxa Selic. Segundo a tese do STF no Tema 962, sobre a parcela da Selic:",
+   "o": [
+    "não incidem IRPJ nem CSLL, pois ela recompõe perdas",
+    "incidem IRPJ e CSLL, pois todo juro é acréscimo patrimonial",
+    "incide apenas o IRPJ",
+    "incide apenas a CSLL",
+    "incidem ambos, mas só no regime do lucro real"
+   ],
+   "a": 0,
+   "c": "O STF considerou inconstitucional a cobrança de IRPJ e CSLL sobre a Selic recebida na repetição de indébito: ela recompõe perda efetiva."
+  },
+  {
+   "t": "Carlos obteve renda com uma atividade ilícita. Quanto ao imposto de renda, é correto afirmar que:",
+   "o": [
+    "não incide, pois o Estado não pode se beneficiar do crime",
+    "incide apenas depois da condenação criminal definitiva",
+    "incide como penalidade pela prática do ilícito",
+    "incide, pois o fato gerador é interpretado sem considerar a validade jurídica dos atos",
+    "não incide, pois a renda ilícita não gera disponibilidade"
+   ],
+   "a": 3,
+   "c": "Art. 118 do CTN e princípio pecunia non olet. O tributo não é sanção: ele alcança a renda obtida."
+  },
+  {
+   "t": "Uma empresa paga salários e, por determinação legal, retém o imposto de renda dos empregados na fonte. Nessa relação, a empresa é:",
+   "o": [
+    "contribuinte, pois é ela que recolhe o imposto",
+    "titular da disponibilidade da renda",
+    "responsável tributária, e o empregado é o contribuinte",
+    "sujeito ativo do imposto",
+    "estranha à relação tributária"
+   ],
+   "a": 2,
+   "c": "Art. 45, parágrafo único, do CTN. Contribuinte é o titular da renda (empregado); a fonte pagadora é responsável pela retenção e pelo recolhimento."
+  }
+ ]
+}

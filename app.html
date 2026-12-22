@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Central de estudos · INSS, BACEN e Receita</title>
+<title>Central de estudos · Receita Federal</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -146,12 +146,13 @@ details.more[open] > summary{margin-bottom:8px}
 
 <script>
 var DOCS = [
-  ["Plano integrado: INSS, Banco Central e Receita (24/11/2026)", "https://claude.ai/artifact/Bb2181uYYNkWdfpywU9G3u"],
+  ["Edital nº 1/2026 da Receita Federal (PDF)", "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira/edital.pdf"],
+  ["Plano anterior ao edital: INSS, Banco Central e Receita (24/11/2026)", "https://claude.ai/artifact/Bb2181uYYNkWdfpywU9G3u"],
   ["Etapa 1: relatório da pesquisa", "https://claude.ai/artifact/QwrKyEtMV8FQtALUftWwJB"],
   ["Etapa 2: conteúdo e mapa do curso", "https://claude.ai/artifact/7DSyxgPXayR6XbgffZMm9S"],
   ["Etapa 3: cronograma de estudos", "https://claude.ai/artifact/Fd2BFY4tPBJWeJf6ADp9dk"]
 ];
-var DNAMES = {PV:"Direito Previdenciário",LP:"Língua Portuguesa",DC:"Direito Constitucional",DA:"Direito Administrativo",RL:"Raciocínio Lógico",IN:"Informática",ET:"Ética no Serviço Público",TP:"Técnica de prova",ES:"Estatística",DE:"Diagnóstico das específicas"};
+var DNAMES = {PV:"Direito Previdenciário",LP:"Língua Portuguesa",DC:"Direito Constitucional",DA:"Direito Administrativo",RL:"Raciocínio Lógico",IN:"Informática",ET:"Ética no Serviço Público",TP:"Técnica de prova",ES:"Estatística",DE:"Diagnóstico das específicas",DT:"Direito Tributário",LT:"Legislação Tributária",LA:"Legislação Aduaneira",CG:"Contabilidade Geral",FD:"Fluência em Dados",AG:"Administração e Finanças Públicas",LI:"Língua Inglesa"};
 var DORDER = ["PV","LP","DC","DA","RL","IN","ET","TP","ES","DE"];
 
 var app = document.getElementById("app"), bar = document.getElementById("bar");
@@ -228,9 +229,9 @@ function refreshHome(){ if(route() === "inicio" && catalog) renderHome(); }
 function renderHome(){
   cur = null; bar.classList.remove("show"); app.textContent = "";
   var head = el("header", "stack");
-  head.appendChild(el("span", "kicker", "INSS · Banco Central · Receita Federal"));
+  head.appendChild(el("span", "kicker", "Receita Federal · Analista-Tributário"));
   head.appendChild(el("h1", null, "Central de estudos"));
-  head.appendChild(el("p", "muted", "Plano integrado para os três concursos. Cada aula criada fica aqui, com o teste que você pode refazer quando quiser."));
+  head.appendChild(el("p", "muted", "Foco no edital nº 1/2026 da Receita. Cada aula criada fica aqui, com o teste que você pode refazer quando quiser."));
   app.appendChild(head);
 
   var st = el("div", "status" + (dbState === "local" ? " local" : ""));
