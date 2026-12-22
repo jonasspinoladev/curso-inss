@@ -1,0 +1,130 @@
+{
+ "id": "cg01",
+ "titulo": "Estrutura conceitual, patrimônio e equação fundamental",
+ "disciplina": "Contabilidade Geral",
+ "modulo": "Módulo 1 · Base",
+ "atualizado": "21/12/2026",
+ "html": "<div class=\"box\"><b>Objetivo da aula</b>Ao final, você vai saber o que é patrimônio, separar ativo, passivo e patrimônio líquido, resolver questões com a equação fundamental e reconhecer as características da informação contábil útil. Corresponde ao item 1 de Contabilidade Geral do edital. A base é a Estrutura Conceitual, CPC 00 (R2). Não precisa saber nada de contabilidade antes.</div>\n<h2>1. Patrimônio</h2>\n<p>Patrimônio é o conjunto de <strong>bens, direitos e obrigações</strong> de uma entidade. Pense na sua casa: o que você tem, o que têm a pagar a você e o que você deve.</p>\n<div class=\"tablewrap\"><table>\n<tr><th>Parte</th><th>O que é</th><th>Exemplos</th></tr>\n<tr><td><strong>Bens</strong></td><td>O que a empresa tem e usa, vende ou troca</td><td>Dinheiro em caixa, estoques, veículos, marcas</td></tr>\n<tr><td><strong>Direitos</strong></td><td>O que ela tem a receber de outros</td><td>Clientes, duplicatas a receber, adiantamento a fornecedores</td></tr>\n<tr><td><strong>Obrigações</strong></td><td>O que ela deve a outros</td><td>Fornecedores, salários a pagar, empréstimos obtidos, impostos a recolher</td></tr>\n</table></div>\n<ul>\n<li>Bens <strong>tangíveis</strong> (ou materiais) têm corpo: máquina, prédio.</li>\n<li>Bens <strong>intangíveis</strong> (ou imateriais) não têm: marca, patente, software.</li>\n</ul>\n<div class=\"box trap\"><b>Pegadinha</b>Leia quem adiantou o dinheiro. Adiantamento <strong>a</strong> fornecedores: a empresa pagou antes e tem um direito (<strong>ativo</strong>). Adiantamento <strong>de</strong> clientes: ela recebeu antes e deve a entrega (<strong>passivo</strong>).</div>\n<h2>2. Ativo, passivo e patrimônio líquido</h2>\n<p>A Estrutura Conceitual define cada elemento de forma mais precisa que “bens, direitos e obrigações”:</p>\n<div class=\"tablewrap\"><table>\n<tr><th>Elemento</th><th>Ideia central</th><th>Itens</th></tr>\n<tr><td><strong>Ativo</strong></td><td>Recurso econômico presente, controlado pela entidade, resultado de eventos passados</td><td>4.3</td></tr>\n<tr><td><strong>Passivo</strong></td><td>Obrigação presente de transferir um recurso econômico, resultado de eventos passados</td><td>4.26</td></tr>\n<tr><td><strong>Patrimônio líquido</strong></td><td>O que sobra dos ativos depois de descontar todos os passivos</td><td>4.63</td></tr>\n<tr><td><strong>Receita</strong></td><td>Aumenta o ativo ou reduz o passivo e faz o patrimônio líquido crescer, sem ser aporte dos sócios</td><td>4.68</td></tr>\n<tr><td><strong>Despesa</strong></td><td>Reduz o ativo ou aumenta o passivo e faz o patrimônio líquido cair, sem ser distribuição aos sócios</td><td>4.69</td></tr>\n</table></div>\n<p><strong>Recurso econômico</strong> é um direito com <strong>potencial</strong> de produzir benefícios econômicos (item 4.4). Não é preciso certeza nem alta probabilidade de que o benefício virá.</p>\n<div class=\"box trap\"><b>Pegadinha</b>O que importa no ativo é o <strong>controle</strong>, e não a propriedade. Uma empresa pode controlar um bem que está em nome de outra. E a simples intenção de comprar uma máquina não cria ativo: falta o evento passado.</div>\n<h2>3. A equação fundamental</h2>\n<div class=\"box memo\"><b>Fórmula</b><strong>Ativo = Passivo + Patrimônio Líquido</strong><br>Ou, isolando: Patrimônio Líquido = Ativo − Passivo.</div>\n<p>O lado direito mostra de onde veio o dinheiro (<strong>origens</strong>). O esquerdo mostra onde ele está (<strong>aplicações</strong>).</p>\n<div class=\"tablewrap\"><table>\n<tr><th>Nome na prova</th><th>Significa</th></tr>\n<tr><td>Capital de terceiros, passivo exigível</td><td>Passivo</td></tr>\n<tr><td>Capital próprio, situação líquida</td><td>Patrimônio líquido</td></tr>\n<tr><td>Capital total à disposição, patrimônio bruto</td><td>Ativo total (passivo + patrimônio líquido)</td></tr>\n<tr><td>Capital social ou nominal</td><td>Valor que os sócios se comprometeram a investir, fixado no estatuto ou contrato</td></tr>\n<tr><td>Capital a integralizar</td><td>Parte prometida pelos sócios e ainda não entregue. Reduz o patrimônio líquido</td></tr>\n</table></div>\n<h3>Exemplo resolvido</h3>\n<p>Em R$ mil: caixa 20, estoques 50, clientes 30, veículos 100, fornecedores 60, empréstimos a pagar 80, salários a pagar 10.</p>\n<div class=\"tablewrap\"><table>\n<tr><th>Passo</th><th>Conta</th><th>Resultado</th></tr>\n<tr><td>1. Ativo</td><td>20 + 50 + 30 + 100</td><td><strong>200</strong></td></tr>\n<tr><td>2. Passivo</td><td>60 + 80 + 10</td><td><strong>150</strong></td></tr>\n<tr><td>3. Patrimônio líquido</td><td>200 − 150</td><td><strong>50</strong></td></tr>\n</table></div>\n<p>Confira: 200 = 150 + 50. O capital de terceiros é 150, o próprio é 50 e o total à disposição é 200.</p>\n<h3>As três situações líquidas</h3>\n<div class=\"tablewrap\"><table>\n<tr><th>Relação</th><th>Situação líquida</th><th>O que indica</th></tr>\n<tr><td>Ativo &gt; Passivo</td><td><strong>Positiva</strong> (ativa, superavitária)</td><td>Pagando tudo, ainda sobra</td></tr>\n<tr><td>Ativo = Passivo</td><td><strong>Nula</strong> (compensada)</td><td>Tudo é financiado por terceiros</td></tr>\n<tr><td>Ativo &lt; Passivo</td><td><strong>Negativa</strong> (passiva, deficitária)</td><td>Não dá para pagar tudo. É o <strong>passivo a descoberto</strong></td></tr>\n</table></div>\n<div class=\"box trap\"><b>Pegadinha</b>O patrimônio líquido pode ser negativo, mas o <strong>ativo e o passivo nunca</strong> são menores que zero. Com situação líquida negativa, a equação continua valendo: ativo 80, passivo 100, patrimônio líquido −20.</div>\n<h2>4. Para que serve o relatório financeiro</h2>\n<p>O objetivo é dar informação útil para quem decide se fornece recursos à entidade (item 1.2). Os usuários <strong>primários</strong> são <strong>investidores e credores, existentes e potenciais</strong>, porque em geral não podem exigir a informação diretamente da empresa (item 1.5).</p>\n<p>Governo, reguladores e o público também usam os relatórios, mas eles não são feitos principalmente para esses grupos (item 1.10).</p>\n<h2>5. Características da informação útil</h2>\n<h3>Fundamentais: sem as duas, a informação não é útil</h3>\n<div class=\"tablewrap\"><table>\n<tr><th>Característica</th><th>O que exige</th></tr>\n<tr><td><strong>Relevância</strong></td><td>Poder fazer diferença na decisão, por ter valor preditivo, confirmatório ou ambos. A materialidade faz parte dela</td></tr>\n<tr><td><strong>Representação fidedigna</strong></td><td>Ser completa, neutra e livre de erros, mostrando a essência econômica e não só a forma jurídica</td></tr>\n</table></div>\n<ul>\n<li><strong>Materialidade:</strong> a informação é material se omitir, distorcer ou obscurecer puder influenciar a decisão. Depende de cada entidade, e a norma não fixa um valor único (item 2.11).</li>\n<li><strong>Livre de erros</strong> não quer dizer exata em tudo. Uma estimativa bem descrita e feita com processo adequado pode ser fidedigna.</li>\n<li><strong>Prudência:</strong> é cautela ao julgar sob incerteza. Ela apoia a neutralidade e não autoriza subavaliar ativos nem superavaliar passivos (item 2.16).</li>\n</ul>\n<h3>De melhoria: tornam mais útil o que já é útil</h3>\n<div class=\"tablewrap\"><table>\n<tr><th>Característica</th><th>Ideia</th></tr>\n<tr><td><strong>Comparabilidade</strong></td><td>Ver semelhanças e diferenças entre períodos ou entidades</td></tr>\n<tr><td><strong>Verificabilidade</strong></td><td>Observadores diferentes e bem informados podem chegar a um consenso</td></tr>\n<tr><td><strong>Tempestividade</strong></td><td>A informação chega a tempo de influir na decisão</td></tr>\n<tr><td><strong>Compreensibilidade</strong></td><td>Classificada e apresentada com clareza</td></tr>\n</table></div>\n<div class=\"box memo\"><b>Para memorizar</b>Fundamentais: <strong>RR</strong> (relevância e representação fidedigna). De melhoria: <strong>CVTC</strong>, “<strong>C</strong>omparo, <strong>V</strong>erifico, a <strong>T</strong>empo, <strong>C</strong>ompreendo”.</div>\n<div class=\"box trap\"><b>Pegadinha</b>As características de melhoria <strong>não salvam</strong> informação irrelevante ou sem representação fidedigna (item 2.37). Comparabilidade também não é uniformidade. E o <strong>custo</strong> não é característica: é uma restrição. O benefício da informação deve justificar o custo (item 2.39).</div>\n<h2>6. Entidade que reporta e pessoa jurídica</h2>\n<p>Entidade que reporta é a que elabora demonstrações contábeis, por obrigação ou por escolha. Ela <strong>não precisa ser pessoa jurídica</strong> (item 3.10).</p>\n<div class=\"tablewrap\"><table>\n<tr><th>Pode ser</th><th>Exemplo</th></tr>\n<tr><td>Uma única entidade</td><td>Uma sociedade limitada</td></tr>\n<tr><td>Parte de uma entidade</td><td>Uma filial ou divisão</td></tr>\n<tr><td>Mais de uma entidade</td><td>Controladora e controladas: demonstrações consolidadas</td></tr>\n<tr><td>Entidades sem relação de controle entre si</td><td>Empresas do mesmo dono: demonstrações combinadas</td></tr>\n</table></div>\n<ul>\n<li>O patrimônio da empresa <strong>não se mistura</strong> com o dos sócios.</li>\n<li>As demonstrações partem, em regra, da <strong>continuidade operacional</strong>: supõe-se que a entidade seguirá funcionando no futuro previsível (item 3.9).</li>\n</ul>\n<h2>7. Resumo para revisão</h2>\n<ul>\n<li>Ativo = Passivo + Patrimônio Líquido.</li>\n<li>Ativo exige controle, e não propriedade. Basta o potencial de benefício.</li>\n<li>Passivo é obrigação presente vinda de evento passado.</li>\n<li>Passivo maior que ativo: passivo a descoberto.</li>\n<li>Capital próprio = patrimônio líquido. Capital de terceiros = passivo.</li>\n<li>Fundamentais: relevância e representação fidedigna. As outras quatro são de melhoria.</li>\n<li>Entidade que reporta pode não ser pessoa jurídica.</li>\n</ul>\n",
+ "questoes": [
+  {
+   "t": "Uma empresa possui bens de R$ 180 mil, direitos de R$ 120 mil e obrigações de R$ 210 mil. O patrimônio líquido é de:",
+   "o": [
+    "R$ 510 mil",
+    "R$ 300 mil",
+    "R$ 90 mil",
+    "R$ 30 mil negativos",
+    "R$ 270 mil"
+   ],
+   "a": 2,
+   "c": "Ativo = 180 + 120 = 300. Patrimônio líquido = 300 − 210 = R$ 90 mil."
+  },
+  {
+   "t": "O ativo de uma empresa soma R$ 500 mil, e o patrimônio líquido equivale a um quarto do passivo. O passivo é de:",
+   "o": [
+    "R$ 400 mil",
+    "R$ 100 mil",
+    "R$ 125 mil",
+    "R$ 375 mil",
+    "R$ 625 mil"
+   ],
+   "a": 0,
+   "c": "Seja P o passivo: 500 = P + P/4 = 1,25P. Logo, P = 400 e o patrimônio líquido é 100. Confira: 400 + 100 = 500."
+  },
+  {
+   "t": "Ocorre passivo a descoberto quando:",
+   "o": [
+    "o ativo é igual ao passivo",
+    "o patrimônio líquido é maior que o passivo",
+    "a empresa não tem dívidas",
+    "o passivo é maior que o ativo",
+    "o capital social ainda não foi integralizado"
+   ],
+   "a": 3,
+   "c": "Com passivo maior que o ativo, a situação líquida é negativa: mesmo usando todo o ativo, não dá para quitar as obrigações."
+  },
+  {
+   "t": "Segundo a Estrutura Conceitual, um ativo é um recurso econômico presente que a entidade:",
+   "o": [
+    "possui em seu nome, com registro de propriedade",
+    "controla como resultado de eventos passados",
+    "pretende adquirir no próximo exercício",
+    "tem certeza de converter em dinheiro",
+    "recebeu necessariamente dos sócios"
+   ],
+   "a": 1,
+   "c": "Item 4.3. O critério é o controle, e não a propriedade. O recurso precisa ter potencial de gerar benefícios, sem exigência de certeza."
+  },
+  {
+   "t": "Assinale a opção que indica apenas itens do passivo:",
+   "o": [
+    "fornecedores e adiantamento a fornecedores",
+    "clientes e salários a pagar",
+    "estoques e empréstimos obtidos",
+    "marcas e patentes",
+    "adiantamento de clientes e impostos a recolher"
+   ],
+   "a": 4,
+   "c": "Quem recebe adiantamento de clientes deve a entrega, e imposto a recolher é dívida. Adiantamento a fornecedores e clientes são direitos, portanto ativo."
+  },
+  {
+   "t": "São características qualitativas fundamentais da informação financeira útil:",
+   "o": [
+    "comparabilidade e tempestividade",
+    "relevância e compreensibilidade",
+    "materialidade e verificabilidade",
+    "relevância e representação fidedigna",
+    "prudência e uniformidade"
+   ],
+   "a": 3,
+   "c": "Item 2.5. Comparabilidade, verificabilidade, tempestividade e compreensibilidade são características de melhoria."
+  },
+  {
+   "t": "Uma informação é clara, comparável e foi divulgada rapidamente, mas não tem capacidade de influenciar as decisões dos usuários. De acordo com a Estrutura Conceitual, ela:",
+   "o": [
+    "é útil, pois reúne três características de melhoria",
+    "é útil, desde que tenha sido auditada",
+    "não é útil, pois as características de melhoria não suprem a falta de relevância",
+    "não é útil, pois faltou a uniformidade",
+    "é material, por ter sido divulgada no prazo"
+   ],
+   "a": 2,
+   "c": "Item 2.37: as características de melhoria não tornam útil uma informação irrelevante ou sem representação fidedigna."
+  },
+  {
+   "t": "Sobre a entidade que reporta, é correto afirmar que ela:",
+   "o": [
+    "pode ser uma única entidade, parte de uma entidade ou mais de uma entidade, e não é necessariamente pessoa jurídica",
+    "deve ser sempre pessoa jurídica com registro na Junta Comercial",
+    "abrange o patrimônio particular dos sócios",
+    "existe apenas nas companhias abertas",
+    "não pode reunir controladora e controladas"
+   ],
+   "a": 0,
+   "c": "Item 3.10. Demonstrações consolidadas, por exemplo, tratam controladora e controladas como uma única entidade que reporta."
+  },
+  {
+   "t": "Uma empresa tem, em R$ mil: caixa 40, clientes 60, estoques 100, fornecedores 90 e empréstimos a pagar 50. O capital próprio e o capital de terceiros são, nessa ordem:",
+   "o": [
+    "140 e 60",
+    "200 e 140",
+    "60 e 200",
+    "100 e 100",
+    "60 e 140"
+   ],
+   "a": 4,
+   "c": "Ativo = 40 + 60 + 100 = 200. Passivo (capital de terceiros) = 90 + 50 = 140. Patrimônio líquido (capital próprio) = 200 − 140 = 60."
+  },
+  {
+   "t": "Quanto à prudência na Estrutura Conceitual, é correto afirmar que ela:",
+   "o": [
+    "permite subavaliar ativos para criar reservas ocultas",
+    "é cautela ao julgar sob incerteza e não autoriza subavaliar ativos nem superavaliar passivos",
+    "é uma das quatro características de melhoria",
+    "substitui a neutralidade",
+    "obriga a reconhecer toda perda possível, ainda que remota"
+   ],
+   "a": 1,
+   "c": "Item 2.16. A prudência apoia a neutralidade. Subavaliar um ativo hoje pode inflar o resultado de períodos futuros."
+  }
+ ]
+}
