@@ -86,6 +86,7 @@ details.disc > summary span{font-family:var(--body);font-weight:400;font-size:14
 .week{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:15px}
 .week li{display:grid;grid-template-columns:76px 1fr;gap:8px}
 .week li.now{font-weight:700}
+.week.wide li{grid-template-columns:124px 1fr}
 details.more > summary{cursor:pointer;font-weight:600;color:var(--accent)}
 details.more[open] > summary{margin-bottom:8px}
 .revgrp{display:flex;flex-direction:column;gap:6px}
@@ -146,6 +147,7 @@ details.more[open] > summary{margin-bottom:8px}
 
 <script>
 var DOCS = [
+  ["Edital nº 1/2026 do Banco Central: Auditor (PDF)", "https://conhecimento.fgv.br/sites/default/files/concursos/edital-auditor_bcn-2026.pdf"],
   ["Edital nº 1/2026 da Receita Federal (PDF)", "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira/edital.pdf"],
   ["Plano anterior ao edital: INSS, Banco Central e Receita (24/11/2026)", "https://claude.ai/artifact/Bb2181uYYNkWdfpywU9G3u"],
   ["Etapa 1: relatório da pesquisa", "https://claude.ai/artifact/QwrKyEtMV8FQtALUftWwJB"],
@@ -229,9 +231,9 @@ function refreshHome(){ if(route() === "inicio" && catalog) renderHome(); }
 function renderHome(){
   cur = null; bar.classList.remove("show"); app.textContent = "";
   var head = el("header", "stack");
-  head.appendChild(el("span", "kicker", "Receita Federal · Analista-Tributário"));
+  head.appendChild(el("span", "kicker", "Receita · Analista-Tributário e Banco Central · Auditor de Dados"));
   head.appendChild(el("h1", null, "Central de estudos"));
-  head.appendChild(el("p", "muted", "Foco no edital nº 1/2026 da Receita. Cada aula criada fica aqui, com o teste que você pode refazer quando quiser."));
+  head.appendChild(el("p", "muted", "Receita até a prova de 21/03/2027 e Banco Central até a prova de 11/04/2027. Cada aula criada fica aqui, com o teste que você pode refazer quando quiser."));
   app.appendChild(head);
 
   var st = el("div", "status" + (dbState === "local" ? " local" : ""));
@@ -354,11 +356,28 @@ function renderHome(){
 var DAY = 864e5;
 function isoLocal(d){ var m = d.getMonth() + 1, dd = d.getDate(); return d.getFullYear() + "-" + (m < 10 ? "0" : "") + m + "-" + (dd < 10 ? "0" : "") + dd; }
 function brDate(iso){ var p = iso.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; }
+// plano.fases: [{nome, inicio, fim, semana, ...}] escolhida pela data de hoje; sem fases, usa plano.fase + plano.semana
+function curFase(){
+  if(!plano) return null;
+  var fs = plano.fases || [];
+  if(!fs.length){ var b = {}; Object.keys(plano.fase || {}).forEach(function(k){ b[k] = plano.fase[k]; }); b.semana = plano.semana || []; return b; }
+  var t = isoLocal(new Date()), pick = null;
+  fs.forEach(function(f){ if(!pick && f.inicio <= t && t <= f.fim) pick = f; });
+  if(!pick){ var fut = fs.filter(function(f){ return f.inicio > t; }); pick = fut.length ? fut[0] : fs[fs.length - 1]; }
+  return pick;
+}
 function todayPlan(){
-  if(!plano || !plano.semana) return null;
+  if(!plano) return null;
+  var iso = isoLocal(new Date());
+  if(plano.dias && plano.dias[iso]) return plano.dias[iso];
+  var f = curFase(); if(!f || !f.semana) return null;
   var w = new Date().getDay();
-  for(var i = 0; i < plano.semana.length; i++) if(plano.semana[i].dia === w) return plano.semana[i];
+  for(var i = 0; i < f.semana.length; i++) if(f.semana[i].dia === w) return f.semana[i];
   return null;
+}
+function discName(code){
+  var n = null; ((catalog && catalog.disciplinas) || []).forEach(function(d){ if(d.id === code) n = d.nome; });
+  return n;
 }
 function findAula(code){
   var r = null;
@@ -380,7 +399,7 @@ function aulaRow(a){
 }
 
 function renderToday(){
-  var t = todayPlan(), f = plano.fase || {}, bl = f.blocos || ["1h30", "30 min"];
+  var t = todayPlan(), f = curFase() || {}, bl = (t && t.blocos) || f.blocos || ["1h30", "30 min"];
   var c = el("section", "card today");
   c.appendChild(el("span", "kicker", (f.nome ? f.nome + " · " : "") + (t ? "hoje, " + t.nome.toLowerCase() : "hoje")));
   if(t){
@@ -392,20 +411,29 @@ function renderToday(){
       c.appendChild(el("p", "status", "Hoje é dia de revisão de 30 dias: troque o simulado pela revisão das aulas de um mês atrás."));
     (t.disc || []).forEach(function(code){
       var a = nextIn(code); if(!a) return;
-      c.appendChild(el("p", "small muted", "Próxima aula de " + (DNAMES[code] || code) + ":"));
+      c.appendChild(el("p", "small muted", "Próxima aula de " + (DNAMES[code] || discName(code) || code) + ":"));
       c.appendChild(aulaRow(a));
       if(ready.indexOf(a[0].toLowerCase()) < 0) c.appendChild(el("p", "small muted", "Peça no chat: “criar a aula " + a[0] + "”."));
     });
   }
   var det = el("details", "more"); det.appendChild(el("summary", null, "Semana inteira e meta da fase"));
   var ul = el("ul", "week");
-  plano.semana.slice().sort(function(a, b){ return (a.dia + 6) % 7 - (b.dia + 6) % 7; }).forEach(function(s){
+  (f.semana || []).slice().sort(function(a, b){ return (a.dia + 6) % 7 - (b.dia + 6) % 7; }).forEach(function(s){
     var li = el("li", s === t ? "now" : null); li.appendChild(el("span", null, s.nome)); li.appendChild(el("span", null, s.titulo)); ul.appendChild(li);
   });
   det.appendChild(ul);
   var info = el("div", "stack"); info.style.marginTop = "10px";
-  [f.periodo, f.carga, f.divisao, f.meta].forEach(function(s){ if(s) info.appendChild(el("p", "small muted", s)); });
-  det.appendChild(info); c.appendChild(det);
+  [f.periodo, f.carga, f.divisao, f.meta].concat(f.regras || []).forEach(function(s){ if(s) info.appendChild(el("p", "small muted", s)); });
+  det.appendChild(info);
+  if(plano.fases && plano.fases.length > 1){
+    det.appendChild(el("p", "small", "Fases do plano"));
+    var fl = el("ul", "week wide");
+    plano.fases.forEach(function(x){
+      var li = el("li", x === f ? "now" : null); li.appendChild(el("span", null, brDate(x.inicio).slice(0, 5) + " a " + brDate(x.fim).slice(0, 5))); li.appendChild(el("span", null, x.nome)); fl.appendChild(li);
+    });
+    det.appendChild(fl);
+  }
+  c.appendChild(det);
   app.appendChild(c);
 }
 
@@ -452,6 +480,18 @@ function renderConcursos(){
     x.appendChild(l2); list.appendChild(x);
   });
   c.appendChild(list);
+  var hoje = isoLocal(new Date()), pz = (plano.prazos || []).filter(function(p){ return p.data >= hoje; });
+  if(pz.length){
+    c.appendChild(el("h3", null, "Próximos prazos de inscrição"));
+    var pl = el("ul", "week wide");
+    pz.forEach(function(p){
+      var left = Math.round((Date.parse(p.data + "T00:00:00") - Date.parse(hoje + "T00:00:00")) / DAY);
+      var li = el("li", left <= 7 ? "now" : null);
+      li.appendChild(el("span", null, brDate(p.data).slice(0, 5) + (left === 0 ? " · hoje" : left === 1 ? " · amanhã" : " · em " + left + " dias")));
+      li.appendChild(el("span", null, p.texto)); pl.appendChild(li);
+    });
+    c.appendChild(pl);
+  }
   if(plano.alvo) c.appendChild(el("p", "small", plano.alvo));
   if(plano.documento){
     var a = el("a", "btn ghost", "Abrir o plano completo"); a.href = plano.documento; a.target = "_blank"; a.rel = "noopener";

@@ -1,11 +1,15 @@
 {
- "atualizado": "21/12/2026",
+ "atualizado": "28/12/2026",
  "fase": {
-  "nome": "Fase 2 · Receita Federal",
-  "periodo": "De 22/12/2026 a 06/03/2027: aulas e questões. De 07/03 a 20/03/2027: só revisão e simulados. Prova em 21/03/2027 (data provável).",
+  "nome": "Fase 2 · Receita em primeiro, Banco Central em paralelo",
+  "periodo": "De 28/12/2026 a 06/03/2027: aulas e questões. De segunda a sexta, a semana segue como antes; o sábado passa a ser do Banco Central. Depois vem a reta final da Receita, de 07/03 a 20/03.",
   "carga": "3 h por dia, 7 dias por semana.",
-  "divisao": "2 h para os específicos (peso 2) · 1 h para os básicos (peso 1).",
-  "meta": "Para passar da objetiva: 50% nos básicos, 50% nos específicos e nenhuma disciplina zerada. Na discursiva, pelo menos 15 dos 30 pontos.",
+  "divisao": "Por semana: 10 h de específicos da Receita, 5 h de básicos (a maioria também cai no BACEN), 2 h de Dados para o BACEN, 1 h de discursiva e 3 h de simulado e revisão.",
+  "meta": "Receita: 50% nos básicos, 50% nos específicos, nenhuma disciplina zerada e pelo menos 15 dos 30 pontos na discursiva. Banco Central: até 06/03, terminar Estatística (ES), Econometria (PE) e Aprendizado de máquina (ML).",
+  "regras": [
+   "Quando Direito Tributário, Contabilidade ou Legislação Aduaneira terminarem (previsto para meados de fevereiro), use o horário livre para Administração e Finanças Públicas (AG) e, depois, para Direito Constitucional (DC).",
+   "Português segue só com questões FGV; aulas só nos assuntos com mais de 30% de erro."
+  ],
   "blocos": [
    "2 h",
    "1 h"
@@ -16,7 +20,7 @@
    "dia": 0,
    "nome": "Domingo",
    "titulo": "Simulado e revisão de 7 dias",
-   "bloco1": "Simulado FGV com questões das disciplinas já estudadas, incluindo 10 de Português.",
+   "bloco1": "Simulado FGV com questões das disciplinas já estudadas da Receita, incluindo 10 de Português.",
    "bloco2": "Corrija o simulado e refaça os testes listados em Revisões pendentes.",
    "disc": []
   },
@@ -25,7 +29,7 @@
    "nome": "Segunda",
    "titulo": "Tributário, Contabilidade e Administrativo",
    "bloco1": "Direito Tributário e Contabilidade Geral (1 h cada: 30 min de aula e 30 min de questões).",
-   "bloco2": "Direito Administrativo.",
+   "bloco2": "Direito Administrativo. Servidor (Lei 8.112) e improbidade também caem no BACEN.",
    "disc": [
     "DT",
     "CG",
@@ -49,7 +53,7 @@
    "nome": "Quarta",
    "titulo": "Previdenciário, Tributário e Raciocínio Lógico",
    "bloco1": "Direito Previdenciário e Direito Tributário (1 h cada: 30 min de aula e 30 min de questões).",
-   "bloco2": "Raciocínio Lógico e 10 questões FGV de Português.",
+   "bloco2": "Raciocínio Lógico e 10 questões FGV de Português (os dois caem nas duas provas). Quando Raciocínio Lógico terminar, Inglês.",
    "disc": [
     "PV",
     "DT",
@@ -73,7 +77,7 @@
    "nome": "Sexta",
    "titulo": "Aduaneira, Previdenciário e Fluência em Dados",
    "bloco1": "Legislação Aduaneira e Direito Previdenciário (1 h cada: 30 min de aula e 30 min de questões).",
-   "bloco2": "Fluência em Dados.",
+   "bloco2": "Fluência em Dados, que também serve de base para o BACEN.",
    "disc": [
     "LA",
     "PV",
@@ -83,43 +87,447 @@
   {
    "dia": 6,
    "nome": "Sábado",
-   "titulo": "Discursiva, Estatística e Administração",
-   "bloco1": "1 h de discursiva (Tributário ou Previdenciário, 20 a 30 linhas) e 1 h de Estatística.",
-   "bloco2": "Administração e Finanças Públicas. Quando terminar, Inglês.",
+   "titulo": "Dados para o Banco Central e discursiva",
+   "bloco1": "Banco Central, 2 aulas. Primeiro Estatística (ES), que conta para as duas provas; depois Econometria e inferência (PE) e Aprendizado de máquina e IA (ML). No sábado 02/01, comece pelo diagnóstico DE01 (prova de TI do BACEN de 2024).",
+   "bloco2": "Discursiva da Receita: 1 questão de Tributário ou Previdenciário, de 20 a 30 linhas.",
    "disc": [
-    "TP",
+    "DE",
     "ES",
-    "AG",
-    "LI"
+    "PE",
+    "ML"
    ]
   }
  ],
+ "fases": [
+  {
+   "id": "f2",
+   "nome": "Fase 2 · Receita em primeiro, Banco Central em paralelo",
+   "inicio": "2026-12-28",
+   "fim": "2027-03-06",
+   "periodo": "De 28/12/2026 a 06/03/2027: aulas e questões. De segunda a sexta, a semana segue como antes; o sábado passa a ser do Banco Central. Depois vem a reta final da Receita, de 07/03 a 20/03.",
+   "carga": "3 h por dia, 7 dias por semana.",
+   "divisao": "Por semana: 10 h de específicos da Receita, 5 h de básicos (a maioria também cai no BACEN), 2 h de Dados para o BACEN, 1 h de discursiva e 3 h de simulado e revisão.",
+   "meta": "Receita: 50% nos básicos, 50% nos específicos, nenhuma disciplina zerada e pelo menos 15 dos 30 pontos na discursiva. Banco Central: até 06/03, terminar Estatística (ES), Econometria (PE) e Aprendizado de máquina (ML).",
+   "regras": [
+    "Quando Direito Tributário, Contabilidade ou Legislação Aduaneira terminarem (previsto para meados de fevereiro), use o horário livre para Administração e Finanças Públicas (AG) e, depois, para Direito Constitucional (DC).",
+    "Português segue só com questões FGV; aulas só nos assuntos com mais de 30% de erro."
+   ],
+   "blocos": [
+    "2 h",
+    "1 h"
+   ],
+   "semana": [
+    {
+     "dia": 0,
+     "nome": "Domingo",
+     "titulo": "Simulado e revisão de 7 dias",
+     "bloco1": "Simulado FGV com questões das disciplinas já estudadas da Receita, incluindo 10 de Português.",
+     "bloco2": "Corrija o simulado e refaça os testes listados em Revisões pendentes.",
+     "disc": []
+    },
+    {
+     "dia": 1,
+     "nome": "Segunda",
+     "titulo": "Tributário, Contabilidade e Administrativo",
+     "bloco1": "Direito Tributário e Contabilidade Geral (1 h cada: 30 min de aula e 30 min de questões).",
+     "bloco2": "Direito Administrativo. Servidor (Lei 8.112) e improbidade também caem no BACEN.",
+     "disc": [
+      "DT",
+      "CG",
+      "DA"
+     ]
+    },
+    {
+     "dia": 2,
+     "nome": "Terça",
+     "titulo": "Legislação Tributária, Aduaneira e Constitucional",
+     "bloco1": "Legislação Tributária e Legislação Aduaneira (1 h cada: 30 min de aula e 30 min de questões).",
+     "bloco2": "Direito Constitucional.",
+     "disc": [
+      "LT",
+      "LA",
+      "DC"
+     ]
+    },
+    {
+     "dia": 3,
+     "nome": "Quarta",
+     "titulo": "Previdenciário, Tributário e Raciocínio Lógico",
+     "bloco1": "Direito Previdenciário e Direito Tributário (1 h cada: 30 min de aula e 30 min de questões).",
+     "bloco2": "Raciocínio Lógico e 10 questões FGV de Português (os dois caem nas duas provas). Quando Raciocínio Lógico terminar, Inglês.",
+     "disc": [
+      "PV",
+      "DT",
+      "RL"
+     ]
+    },
+    {
+     "dia": 4,
+     "nome": "Quinta",
+     "titulo": "Contabilidade, Legislação Tributária e Administrativo",
+     "bloco1": "Contabilidade Geral e Legislação Tributária (1 h cada: 30 min de aula e 30 min de questões).",
+     "bloco2": "Direito Administrativo.",
+     "disc": [
+      "CG",
+      "LT",
+      "DA"
+     ]
+    },
+    {
+     "dia": 5,
+     "nome": "Sexta",
+     "titulo": "Aduaneira, Previdenciário e Fluência em Dados",
+     "bloco1": "Legislação Aduaneira e Direito Previdenciário (1 h cada: 30 min de aula e 30 min de questões).",
+     "bloco2": "Fluência em Dados, que também serve de base para o BACEN.",
+     "disc": [
+      "LA",
+      "PV",
+      "FD"
+     ]
+    },
+    {
+     "dia": 6,
+     "nome": "Sábado",
+     "titulo": "Dados para o Banco Central e discursiva",
+     "bloco1": "Banco Central, 2 aulas. Primeiro Estatística (ES), que conta para as duas provas; depois Econometria e inferência (PE) e Aprendizado de máquina e IA (ML). No sábado 02/01, comece pelo diagnóstico DE01 (prova de TI do BACEN de 2024).",
+     "bloco2": "Discursiva da Receita: 1 questão de Tributário ou Previdenciário, de 20 a 30 linhas.",
+     "disc": [
+      "DE",
+      "ES",
+      "PE",
+      "ML"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "nome": "Fase 3 · Reta final da Receita",
+   "inicio": "2027-03-07",
+   "fim": "2027-03-21",
+   "periodo": "De 07/03 a 20/03/2027: só revisão, questões e simulados da Receita. Prova em 21/03/2027 (domingo): 8h–12h básicos e discursiva; 15h–19h específicos.",
+   "carga": "3 h por dia, 7 dias por semana.",
+   "divisao": "2 h de específicos · 1 h de básicos, sempre com questões FGV e guiadas pelos erros dos simulados. O Banco Central para nestas duas semanas.",
+   "meta": "Receita: 50% nos básicos, 50% nos específicos, nenhuma disciplina zerada e pelo menos 15 dos 30 pontos na discursiva.",
+   "regras": [
+    "Os locais de prova saem a partir de 15/03/2027: confira o seu."
+   ],
+   "blocos": [
+    "2 h",
+    "1 h"
+   ],
+   "semana": [
+    {
+     "dia": 0,
+     "nome": "Domingo",
+     "titulo": "Simulado da Receita no ritmo da prova",
+     "bloco1": "Simulado FGV de específicos: 40 questões em 2 h.",
+     "bloco2": "Corrija e anote os assuntos em que errou: eles guiam a semana.",
+     "disc": []
+    },
+    {
+     "dia": 1,
+     "nome": "Segunda",
+     "titulo": "Revisão: Tributário e Previdenciário",
+     "bloco1": "Questões FGV de Direito Tributário e Previdenciário (20 questões na prova), pelos erros do simulado.",
+     "bloco2": "Básicos: Português e Inglês.",
+     "disc": []
+    },
+    {
+     "dia": 2,
+     "nome": "Terça",
+     "titulo": "Revisão: Legislação Tributária",
+     "bloco1": "Questões FGV de Legislação Tributária (22 questões na prova).",
+     "bloco2": "Básicos: Constitucional e Administrativo.",
+     "disc": []
+    },
+    {
+     "dia": 3,
+     "nome": "Quarta",
+     "titulo": "Revisão: Legislação Aduaneira",
+     "bloco1": "Questões FGV de Legislação Aduaneira (22 questões na prova).",
+     "bloco2": "Básicos: Raciocínio Lógico e Estatística.",
+     "disc": []
+    },
+    {
+     "dia": 4,
+     "nome": "Quinta",
+     "titulo": "Revisão: Contabilidade",
+     "bloco1": "Questões FGV de Contabilidade Geral (16 questões na prova).",
+     "bloco2": "Básicos: Fluência em Dados e Administração e Finanças Públicas.",
+     "disc": []
+    },
+    {
+     "dia": 5,
+     "nome": "Sexta",
+     "titulo": "Discursiva e pontos fracos",
+     "bloco1": "1 discursiva de Tributário ou Previdenciário (30 linhas) e revisão dos assuntos com mais erros.",
+     "bloco2": "Simulado curto de básicos: 30 questões.",
+     "disc": []
+    },
+    {
+     "dia": 6,
+     "nome": "Sábado",
+     "titulo": "Revisão dos resumos",
+     "bloco1": "Releia os resumos e as questões erradas da semana.",
+     "bloco2": "Básicos: questões FGV das disciplinas com menor nota.",
+     "disc": []
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "nome": "Fase 4 · Banco Central",
+   "inicio": "2027-03-22",
+   "fim": "2027-04-04",
+   "periodo": "De 22/03 a 04/04/2027: só Banco Central, com as aulas de Dados que faltam. Reta final de 05/04 a 10/04; prova em 11/04/2027.",
+   "carga": "3 h por dia, 7 dias por semana.",
+   "divisao": "2 h de específicos de Dados (Módulo II, 60 dos 90 pontos) · 1 h de Módulo I (Português, Inglês, Raciocínio Lógico e Legislação e Ética).",
+   "meta": "Banco Central: pelo menos 15 acertos no Módulo I e 30 no Módulo II (50% de cada) e no mínimo 10 dos 20 pontos em cada uma das 2 discursivas.",
+   "regras": [
+    "Programação (PD) e Bancos de dados (BD): se o teste da aula der mais de 70%, passe para a próxima aula sem ler a teoria.",
+    "Se as aulas de Dados terminarem antes de 04/04, use o tempo para questões FGV e para a discursiva."
+   ],
+   "blocos": [
+    "2 h",
+    "1 h"
+   ],
+   "semana": [
+    {
+     "dia": 0,
+     "nome": "Domingo",
+     "titulo": "Simulado e discursiva do BACEN",
+     "bloco1": "Simulado FGV: 30 questões de Dados em 1 h 30 e 1 discursiva de Dados (30 linhas) em 30 min.",
+     "bloco2": "Corrija e refaça os testes listados em Revisões pendentes.",
+     "disc": [
+      "TB"
+     ]
+    },
+    {
+     "dia": 1,
+     "nome": "Segunda",
+     "titulo": "Engenharia e bancos de dados",
+     "bloco1": "Engenharia e processamento de dados (ED) e Bancos de dados (BD), 1 h cada.",
+     "bloco2": "Legislação e Ética: Lei Anticorrupção e conflito de interesses. Revise também DA01, DA10 a DA13 e DA15.",
+     "disc": [
+      "ED",
+      "BD",
+      "LE"
+     ]
+    },
+    {
+     "dia": 2,
+     "nome": "Terça",
+     "titulo": "Programação e BI",
+     "bloco1": "Programação aplicada a dados (PD) e BI e visualização (BI), 1 h cada.",
+     "bloco2": "Português (10 questões FGV) e Inglês (1 texto).",
+     "disc": [
+      "PD",
+      "BI"
+     ]
+    },
+    {
+     "dia": 3,
+     "nome": "Quarta",
+     "titulo": "Governança e decisão",
+     "bloco1": "Governança, privacidade e IA responsável (GD) e Inteligência de decisão e setor público (DS), 1 h cada.",
+     "bloco2": "Raciocínio Lógico: questões FGV.",
+     "disc": [
+      "GD",
+      "DS"
+     ]
+    },
+    {
+     "dia": 4,
+     "nome": "Quinta",
+     "titulo": "Engenharia e bancos de dados",
+     "bloco1": "ED e BD: próximas aulas.",
+     "bloco2": "Legislação e Ética: questões FGV.",
+     "disc": [
+      "ED",
+      "BD",
+      "LE"
+     ]
+    },
+    {
+     "dia": 5,
+     "nome": "Sexta",
+     "titulo": "Estatística, econometria e ML",
+     "bloco1": "1 h de questões de revisão de Estatística, Econometria e ML (aulas dos sábados da Fase 2) e 1 h da próxima aula de Dados que faltar.",
+     "bloco2": "Discursiva do BACEN: 1 questão de Dados em até 30 linhas.",
+     "disc": [
+      "PE",
+      "ML",
+      "TB"
+     ]
+    },
+    {
+     "dia": 6,
+     "nome": "Sábado",
+     "titulo": "Programação, BI, governança e decisão",
+     "bloco1": "As próximas aulas que faltarem de PD, BI, GD ou DS.",
+     "bloco2": "Inglês e Português: questões FGV.",
+     "disc": [
+      "PD",
+      "BI",
+      "GD",
+      "DS"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f5",
+   "nome": "Fase 5 · Reta final do Banco Central",
+   "inicio": "2027-04-05",
+   "fim": "2027-04-11",
+   "periodo": "De 05/04 a 10/04/2027: só revisão, questões e simulados do BACEN. Prova em 11/04/2027 (domingo): objetiva das 8h às 13h e discursiva das 16h às 20h.",
+   "carga": "3 h por dia.",
+   "divisao": "2 h de Dados · 1 h de Módulo I, com questões FGV.",
+   "meta": "Banco Central: pelo menos 15 acertos no Módulo I e 30 no Módulo II (50% de cada) e no mínimo 10 dos 20 pontos em cada uma das 2 discursivas.",
+   "blocos": [
+    "2 h",
+    "1 h"
+   ],
+   "semana": [
+    {
+     "dia": 1,
+     "nome": "Segunda",
+     "titulo": "Simulado do BACEN",
+     "bloco1": "Simulado FGV de Dados: 40 questões em 2 h.",
+     "bloco2": "Corrija e anote os assuntos em que errou.",
+     "disc": []
+    },
+    {
+     "dia": 2,
+     "nome": "Terça",
+     "titulo": "Revisão: bancos de dados, engenharia e programação",
+     "bloco1": "Questões de BD, ED e PD, pelos erros do simulado.",
+     "bloco2": "Módulo I: Português e Inglês.",
+     "disc": []
+    },
+    {
+     "dia": 3,
+     "nome": "Quarta",
+     "titulo": "Discursiva",
+     "bloco1": "2 discursivas de Dados (30 linhas cada), no tempo da prova.",
+     "bloco2": "Legislação e Ética: questões FGV.",
+     "disc": []
+    },
+    {
+     "dia": 4,
+     "nome": "Quinta",
+     "titulo": "Revisão: estatística, ML e BI",
+     "bloco1": "Questões de PE, ML e BI.",
+     "bloco2": "Raciocínio Lógico: questões FGV.",
+     "disc": []
+    },
+    {
+     "dia": 5,
+     "nome": "Sexta",
+     "titulo": "Revisão: governança e decisão",
+     "bloco1": "Questões de GD e DS e releitura dos resumos.",
+     "bloco2": "Simulado curto de Módulo I: 30 questões.",
+     "disc": []
+    },
+    {
+     "dia": 6,
+     "nome": "Sábado",
+     "titulo": "Véspera da prova do Banco Central",
+     "bloco1": "Só revisão leve dos resumos. Confira o local de prova e separe documento com foto e caneta de corpo transparente.",
+     "bloco2": "Descanso.",
+     "disc": []
+    }
+   ]
+  }
+ ],
+ "dias": {
+  "2027-03-20": {
+   "dia": 6,
+   "nome": "Sábado",
+   "titulo": "Véspera da prova da Receita",
+   "bloco1": "Só revisão leve dos resumos. Confira o local de prova e separe documento com foto e caneta de corpo transparente.",
+   "bloco2": "Descanso.",
+   "disc": [],
+   "blocos": [
+    "revisão leve",
+    "depois"
+   ]
+  },
+  "2027-03-21": {
+   "dia": 0,
+   "nome": "Domingo",
+   "titulo": "Prova da Receita Federal",
+   "bloco1": "Manhã, das 8h às 12h: básicos e discursiva.",
+   "bloco2": "Tarde, das 15h às 19h: específicos. Boa prova!",
+   "disc": [],
+   "blocos": [
+    "manhã",
+    "tarde"
+   ]
+  },
+  "2027-04-11": {
+   "dia": 0,
+   "nome": "Domingo",
+   "titulo": "Prova do Banco Central",
+   "bloco1": "Objetiva, das 8h às 13h.",
+   "bloco2": "Discursiva, das 16h às 20h. Boa prova!",
+   "disc": [],
+   "blocos": [
+    "manhã",
+    "tarde"
+   ]
+  }
+ },
  "revisoes30": [
   "2026-12-27",
   "2027-01-31",
-  "2027-02-28"
+  "2027-02-28",
+  "2027-03-28"
  ],
- "alvo": "Alvo definido em 21/12/2026: Receita Federal, Analista-Tributário. INSS e Banco Central ficam em pausa.",
+ "alvo": "Alvos definidos em 28/12/2026: Receita Federal, Analista-Tributário (prova em 21/03/2027), e Banco Central, Auditor do Perfil 3 Inteligência de Dados (prova em 11/04/2027). O INSS fica em pausa.",
+ "prazos": [
+  {
+   "data": "2027-01-04",
+   "texto": "Banco Central: abrem as inscrições e o pedido de isenção, às 16h"
+  },
+  {
+   "data": "2027-01-05",
+   "texto": "Receita: fim do pedido de isenção, às 16h"
+  },
+  {
+   "data": "2027-01-06",
+   "texto": "Banco Central: fim do pedido de isenção, às 18h"
+  },
+  {
+   "data": "2027-02-04",
+   "texto": "Receita: fim das inscrições, às 16h · Banco Central: fim das inscrições, às 18h"
+  },
+  {
+   "data": "2027-02-05",
+   "texto": "Último dia para pagar o DARF da Receita (R$ 130) e a GRU do Banco Central (R$ 100)"
+  }
+ ],
  "concursos": [
   {
    "nome": "Receita Federal",
    "situacao": "Edital publicado em 18/12/2026 · 116 vagas de Analista-Tributário",
    "rotulo": "Oficial",
-   "marco": "Inscrições até 04/02/2027, às 16h · prova em 21/03/2027",
+   "marco": "Isenção até 05/01, às 16h · inscrições até 04/02/2027, às 16h · prova em 21/03/2027",
    "marcoRotulo": "Edital",
    "data": "2027-02-04"
   },
   {
    "nome": "Banco Central",
-   "situacao": "Sem edital · 150 vagas pela FGV",
+   "situacao": "Edital publicado em 28/12/2026 · 38 vagas de Auditor em Inteligência de Dados (Brasília 26, SP 7, RJ 5)",
    "rotulo": "Oficial",
-   "marco": "Edital até 30/12/2026",
-   "marcoRotulo": "Previsão",
-   "data": "2026-12-30"
+   "marco": "Inscrições de 04/01 a 04/02/2027, às 18h (isenção de 04/01 a 06/01) · prova em 11/04/2027",
+   "marcoRotulo": "Edital",
+   "data": "2027-02-04"
   },
   {
    "nome": "INSS",
-   "situacao": "Sem autorização · pedido de vagas no MGI",
+   "situacao": "Sem autorização · Orçamento 2027 aprovado pelo Congresso em 17/12/2026, ainda sem vagas garantidas para o INSS",
    "rotulo": "Oficial",
    "marco": "Autorização talvez em 2027",
    "marcoRotulo": "Previsão vaga"
