@@ -95,7 +95,8 @@
     "ES",
     "PE",
     "ML"
-   ]
+   ],
+   "sequencia": 2
   }
  ],
  "fases": [
@@ -196,7 +197,8 @@
       "ES",
       "PE",
       "ML"
-     ]
+     ],
+     "sequencia": 2
     }
    ]
   },
@@ -489,23 +491,38 @@
  "prazos": [
   {
    "data": "2027-01-04",
-   "texto": "Banco Central: abrem as inscrições e o pedido de isenção, às 16h"
+   "concurso": "Banco Central",
+   "texto": "Abrem as inscrições e o pedido de isenção, às 16h"
   },
   {
    "data": "2027-01-05",
-   "texto": "Receita: fim do pedido de isenção, às 16h"
+   "concurso": "Receita Federal",
+   "texto": "Fim do pedido de isenção, às 16h"
   },
   {
    "data": "2027-01-06",
-   "texto": "Banco Central: fim do pedido de isenção, às 18h"
+   "concurso": "Banco Central",
+   "texto": "Fim do pedido de isenção, às 18h"
   },
   {
    "data": "2027-02-04",
-   "texto": "Receita: fim das inscrições, às 16h · Banco Central: fim das inscrições, às 18h"
+   "concurso": "Receita Federal",
+   "texto": "Fim das inscrições, às 16h"
+  },
+  {
+   "data": "2027-02-04",
+   "concurso": "Banco Central",
+   "texto": "Fim das inscrições, às 18h"
   },
   {
    "data": "2027-02-05",
-   "texto": "Último dia para pagar o DARF da Receita (R$ 130) e a GRU do Banco Central (R$ 100)"
+   "concurso": "Receita Federal",
+   "texto": "Último dia para pagar a taxa de R$ 130 (DARF)"
+  },
+  {
+   "data": "2027-02-05",
+   "concurso": "Banco Central",
+   "texto": "Último dia para pagar a taxa de R$ 100 (GRU)"
   }
  ],
  "concursos": [
@@ -515,7 +532,10 @@
    "rotulo": "Oficial",
    "marco": "Isenção até 05/01, às 16h · inscrições até 04/02/2027, às 16h · prova em 21/03/2027",
    "marcoRotulo": "Edital",
-   "data": "2027-02-04"
+   "data": "2027-02-04",
+   "cargo": "Analista-Tributário",
+   "prova": "2027-03-21",
+   "inscricao": "https://conhecimento.fgv.br/concursos/rfb26"
   },
   {
    "nome": "Banco Central",
@@ -523,7 +543,10 @@
    "rotulo": "Oficial",
    "marco": "Inscrições de 04/01 a 04/02/2027, às 18h (isenção de 04/01 a 06/01) · prova em 11/04/2027",
    "marcoRotulo": "Edital",
-   "data": "2027-02-04"
+   "data": "2027-02-04",
+   "cargo": "Auditor, Inteligência de Dados",
+   "prova": "2027-04-11",
+   "inscricao": "https://conhecimento.fgv.br/concursos/bcb26"
   },
   {
    "nome": "INSS",

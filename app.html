@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Central de estudos · Receita Federal</title>
+<title>Central de estudos · Receita e Banco Central</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-/* Layout: coluna única de leitura; início lista as aulas por disciplina; aula e teste na mesma página, com barra de correção fixa no rodapé */
+/* Layout: coluna única; início mostra a aula de hoje, os concursos e as aulas por concurso; aula e teste na mesma página, com barra de correção fixa no rodapé */
 :root{
   --bg:#f3f5f6; --surface:#ffffff; --ink:#16242b; --muted:#566a73; --line:#d5dde1;
   --accent:#0d6672; --accent-ink:#ffffff; --accent-soft:#dcedf0;
@@ -47,48 +47,69 @@ a{color:var(--accent)}
 .btns{display:flex;gap:8px;flex-wrap:wrap}
 .back{align-self:flex-start;font-weight:700;text-decoration:none}
 
-/* início */
-.status{font-size:14px;padding:8px 12px;border-radius:8px;background:var(--accent-soft);color:var(--ink)}
-.status.local{background:var(--warn-soft)}
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.tile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px}
-.tile b{display:block;font-family:var(--display);font-size:26px;font-variant-numeric:tabular-nums;line-height:1.1}
-.tile span{font-size:13px;color:var(--muted)}
-details.disc{background:var(--surface);border:1px solid var(--line);border-radius:10px}
-details.disc > summary{cursor:pointer;padding:14px 16px;display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-family:var(--display);font-weight:700;font-size:18px}
-details.disc > summary span{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
-.mod{padding:10px 16px 4px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;padding:10px 16px;text-decoration:none;color:var(--ink);min-height:44px}
-.row .code{font-weight:700;font-variant-numeric:tabular-nums;font-size:14px;color:var(--accent)}
-.row.off{color:var(--muted)} .row.off .code{color:var(--muted)}
-.pill{font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px;border:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
-.pill.ready{background:var(--accent-soft);border-color:var(--accent);color:var(--ink)}
+/* início: aula de hoje, concursos, aulas por concurso e, no fim, o que é consulta */
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap}
+.top h1{font-size:22px}
+.sec{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.sec > h2{font-size:24px}
+.pill{font-size:13px;font-weight:700;padding:3px 9px;border-radius:999px;border:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+.pill.ready{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .pill.good{background:var(--ok-soft);border-color:var(--ok);color:var(--ink)}
 .pill.mid{background:var(--warn-soft);border-color:var(--warn);color:var(--ink)}
 .pill.low{background:var(--bad-soft);border-color:var(--bad);color:var(--ink)}
-.mod{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
-.tag{font-size:11px;font-weight:700;letter-spacing:.02em;text-transform:none;padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--ink)}
-.tag.only{background:var(--bg);border:1px solid var(--line);color:var(--muted)}
-.nucleo{display:flex;flex-direction:column;gap:6px;margin-top:8px}
-.nucleo h3{font-size:19px}
-.later{margin:0;padding-left:20px;font-size:15px;color:var(--muted)}
-.conc{display:flex;flex-direction:column;gap:4px;padding:10px 0;border-top:1px solid var(--line)}
-.conc:first-of-type{border-top:0;padding-top:0}
-.conc b{font-family:var(--display);font-size:17px}
-.conc .line{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;font-size:15px}
-.pill.ofi{background:var(--ok-soft);border-color:var(--ok);color:var(--ink)}
-.pill.prev{background:var(--warn-soft);border-color:var(--warn);color:var(--ink)}
-.today .blk{display:flex;flex-direction:column;gap:2px}
-.today .blk b{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
-.next{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);min-height:44px}
-.next .code{font-weight:700;font-size:14px;color:var(--accent)}
-.next.off{color:var(--muted)} .next.off .code{color:var(--muted)}
-.week{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:15px}
-.week li{display:grid;grid-template-columns:76px 1fr;gap:8px}
-.week li.now{font-weight:700}
-.week.wide li{grid-template-columns:124px 1fr}
-details.more > summary{cursor:pointer;font-weight:600;color:var(--accent)}
-details.more[open] > summary{margin-bottom:8px}
+.hoje{background:var(--accent);color:var(--accent-ink);border-radius:16px;padding:20px 16px 16px;display:flex;flex-direction:column;gap:14px}
+.hoje h2{font-size:34px;line-height:1.05}
+.hoje .sub{font-size:17px}
+.passos{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.passo{display:grid;grid-template-columns:34px minmax(0,1fr);gap:4px 12px;background:var(--surface);color:var(--ink);border-radius:10px;padding:14px 12px;text-decoration:none}
+.passo .n{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;border:2px solid var(--accent);color:var(--accent)}
+.passo.feito .n{background:var(--ok);border-color:var(--ok);color:var(--surface)}
+.passo b{font-family:var(--display);font-size:19px;line-height:1.2}
+.passo .meta{font-size:14px;color:var(--muted)}
+.passo .acao{font-weight:700;color:var(--accent)}
+.passo.feito .acao{color:var(--ok)}
+.passo > :not(.n){grid-column:2}
+.passo .n{grid-row:1 / span 6}
+.passo .btn{justify-self:start;margin-top:4px}
+.hoje .btn.go{background:var(--surface);color:var(--accent);width:100%;font-size:18px;min-height:52px}
+.hoje a:focus-visible,.hoje summary:focus-visible{outline-color:var(--accent-ink)}
+.hoje details > summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+.hoje details > summary::before,.mais > summary::before{content:"+";font-weight:700;width:20px;flex:none}
+.hoje details[open] > summary::before,.mais[open] > summary::before{content:"–"}
+.hoje details p{margin-bottom:8px;font-size:16px}
+.concs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.conc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.conc h3{font-size:21px}
+.falta{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.falta b{font-family:var(--display);font-size:44px;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.prazos{list-style:none;margin:0;padding:10px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px;font-size:15px}
+.prazos li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px}
+.prazos b{font-variant-numeric:tabular-nums}
+.prazos .perto b{color:var(--bad)}
+.conc .btn{margin-top:auto}
+.abas{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));grid-auto-flow:column;border:1.5px solid var(--accent);border-radius:10px;overflow:hidden}
+.abas button{font:inherit;font-size:16px;font-weight:700;min-height:48px;border:0;background:transparent;color:var(--accent);cursor:pointer;padding:6px}
+.abas button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.abas button:focus-visible{outline:3px solid var(--ink);outline-offset:-4px}
+.lista{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.row{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;padding:11px 14px;text-decoration:none;color:var(--ink);min-height:48px;line-height:1.35}
+.lista > .row + .row,.mais .row + .row{border-top:1px solid var(--line)}
+.row .code{font-weight:700;font-variant-numeric:tabular-nums;font-size:14px;color:var(--accent)}
+.row small{display:block;font-size:14px;color:var(--muted)}
+.row.off,.row.off .code{color:var(--muted)} .row.off .pill{border:0;font-weight:400;padding:0}
+.mais{background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.mais > summary{cursor:pointer;list-style:none;padding:12px 14px;min-height:48px;display:flex;align-items:center;gap:8px;font-weight:700}
+.mais > summary::-webkit-details-marker,.hoje summary::-webkit-details-marker{display:none}
+.hoje summary{list-style:none}
+.mais > summary > span:first-child{flex:1;min-width:0}
+.mais > summary small{font-weight:400;font-size:14px;color:var(--muted);white-space:nowrap}
+.dentro{padding:4px 14px 16px;display:flex;flex-direction:column;gap:12px}
+.mod{padding:10px 14px 2px;font-size:14px;font-weight:700;color:var(--muted);border-top:1px solid var(--line)}
+.week{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:16px}
+.week li{display:grid;grid-template-columns:80px minmax(0,1fr);gap:8px}
+.week.wide li{grid-template-columns:118px minmax(0,1fr)}
+.week li.now{font-weight:700;color:var(--accent)}
+.grupo{font-size:18px;margin-top:8px}
 .revgrp{display:flex;flex-direction:column;gap:6px}
 .revgrp h3{font-size:16px}
 
@@ -179,12 +200,6 @@ function getJSON(path){
 }
 function route(){ var h = (location.hash || "").replace("#", "").toLowerCase(); return /^[a-z0-9-]+$/.test(h) ? h : "inicio"; }
 function pct(n, t){ return t ? Math.round(n / t * 100) : 0; }
-function pillFor(id){
-  var n = notas[id];
-  if(n && n.total){ var p = pct(n.melhor, n.total); return ["pill " + (p >= 70 ? "good" : p >= 50 ? "mid" : "low"), n.melhor + "/" + n.total]; }
-  if(ready.indexOf(id) >= 0) return ["pill ready", "Disponível"];
-  return ["pill", "Não criada"];
-}
 
 /* ---------- notas: conta (db) com cópia local ---------- */
 var local = false; // true quando roda no servidor.py do seu computador
@@ -228,134 +243,33 @@ function saveNota(id, rec){
 function refreshHome(){ if(route() === "inicio" && catalog) renderHome(); }
 
 /* ---------- início ---------- */
-function renderHome(){
-  cur = null; bar.classList.remove("show"); app.textContent = "";
-  var head = el("header", "stack");
-  head.appendChild(el("span", "kicker", "Receita · Analista-Tributário e Banco Central · Auditor de Dados"));
-  head.appendChild(el("h1", null, "Central de estudos"));
-  head.appendChild(el("p", "muted", "Receita até a prova de 21/03/2027 e Banco Central até a prova de 11/04/2027. Cada aula criada fica aqui, com o teste que você pode refazer quando quiser."));
-  app.appendChild(head);
-
-  var st = el("div", "status" + (dbState === "local" ? " local" : ""));
-  st.textContent = dbState === "pasta" ? "Notas salvas no arquivo notas.json, na pasta do curso." : dbState === "conta" ? "Suas notas ficam salvas na sua conta e aparecem em qualquer aparelho."
-    : dbState === "local" ? "Notas salvas neste navegador. Use Exportar notas, no fim da página, para fazer backup." : "Conectando ao registro de notas…";
-  app.appendChild(st);
-
-  var total = 0, feitas = 0, criadas = 0, soma = 0, somaT = 0;
-  catalog.disciplinas.forEach(function(d){ d.modulos.forEach(function(m){ m.aulas.forEach(function(a){
-    total++; var id = a[0].toLowerCase();
-    if(ready.indexOf(id) >= 0) criadas++;
-    if(notas[id] && notas[id].total){ feitas++; soma += notas[id].melhor; somaT += notas[id].total; }
-  }); }); });
-  var tiles = el("div", "tiles");
-  [[criadas + "/" + total, "aulas criadas"], [String(feitas), "testes feitos"], [somaT ? pct(soma, somaT) + "%" : "–", "média nos testes"]].forEach(function(t){
-    var x = el("div", "tile"); x.appendChild(el("b", null, t[0])); x.appendChild(el("span", null, t[1])); tiles.appendChild(x);
-  });
-  app.appendChild(tiles);
-
-  if(plano){ renderToday(); renderReviews(); renderConcursos(); }
-
-  var start = el("section", "card");
-  start.appendChild(el("span", "kicker", "Comece aqui"));
-  start.appendChild(el("h2", null, "Teste diagnóstico"));
-  var dn = notas.diagnostico;
-  start.appendChild(el("p", "muted", dn && dn.total ? "Última nota: " + dn.ultima + "/" + dn.total + " · melhor: " + dn.melhor + "/" + dn.total + " · tentativas: " + dn.tentativas
-    : "40 questões das sete disciplinas, para medir de onde você parte. Leva de 40 a 60 minutos."));
-  var b = el("a", "btn", dn && dn.total ? "Refazer o diagnóstico" : "Fazer o diagnóstico"); b.href = "#diagnostico";
-  var bw = el("div", "btns"); bw.appendChild(b); start.appendChild(bw);
-  app.appendChild(start);
-
-  var next = null;
-  catalog.disciplinas.forEach(function(d){ d.modulos.forEach(function(m){ m.aulas.forEach(function(a){
-    var id = a[0].toLowerCase(); if(!next && ready.indexOf(id) >= 0 && !(notas[id] && notas[id].total)) next = a;
-  }); }); });
-  if(next){
-    var nx = el("section", "card");
-    nx.appendChild(el("span", "kicker", "Próxima aula disponível"));
-    nx.appendChild(el("h2", null, next[0] + " · " + next[1]));
-    var nb = el("a", "btn", "Abrir a aula"); nb.href = "#" + next[0].toLowerCase();
-    var nw = el("div", "btns"); nw.appendChild(nb); nx.appendChild(nw); app.appendChild(nx);
-  }
-
-  var sec = el("section", "stack");
-  sec.appendChild(el("h2", null, "Aulas"));
-  sec.appendChild(el("p", "muted small", "As aulas são criadas sob demanda. Peça no chat “próxima aula” ou o código, como DA01."));
-  var openCode = todayPlan() && todayPlan().disc.length ? todayPlan().disc[0] : null;
-  function discBlock(d, i){
-    var det = el("details", "disc"); if(openCode ? d.id === openCode : i === 0) det.open = true;
-    var n = 0, c = 0;
-    d.modulos.forEach(function(m){ m.aulas.forEach(function(a){ n++; if(ready.indexOf(a[0].toLowerCase()) >= 0) c++; }); });
-    var sum = el("summary"); sum.appendChild(document.createTextNode(d.nome)); sum.appendChild(el("span", null, c + " de " + n + " criadas")); det.appendChild(sum);
-    d.modulos.forEach(function(m, k){
-      var mh = el("div", "mod"); mh.appendChild(el("span", null, "Módulo " + (k + 1) + " · " + m.nome));
-      if(m.tag) mh.appendChild(el("span", "tag" + (/^Só/.test(m.tag) ? " only" : ""), m.tag));
-      det.appendChild(mh);
-      m.aulas.forEach(function(a){
-        var id = a[0].toLowerCase(), on = ready.indexOf(id) >= 0;
-        var r = el(on ? "a" : "div", "row" + (on ? "" : " off")); if(on) r.href = "#" + id;
-        r.appendChild(el("span", "code", a[0])); r.appendChild(el("span", null, a[1]));
-        var p = pillFor(id); r.appendChild(el("span", p[0], p[1])); det.appendChild(r);
-      });
-    });
-    return det;
-  }
-  if(catalog.nucleos){
-    catalog.nucleos.forEach(function(nc){
-      var box = el("div", "nucleo");
-      box.appendChild(el("h3", null, nc.nome));
-      if(nc.desc) box.appendChild(el("p", "muted small", nc.desc));
-      sec.appendChild(box);
-      catalog.disciplinas.forEach(function(d, i){ if(d.nucleo === nc.id) sec.appendChild(discBlock(d, i)); });
-      if(nc.depois && nc.depois.length){
-        sec.appendChild(el("p", "small muted", "Entram depois dos editais:"));
-        var ul = el("ul", "later"); nc.depois.forEach(function(t){ ul.appendChild(el("li", null, t)); }); sec.appendChild(ul);
-      }
-    });
-  } else catalog.disciplinas.forEach(function(d, i){ sec.appendChild(discBlock(d, i)); });
-  app.appendChild(sec);
-
-  var bk = el("section", "card");
-  bk.appendChild(el("h3", null, "Backup das notas"));
-  bk.appendChild(el("p", "muted small", "Exporte de vez em quando. Se trocar de navegador ou limpar os dados, importe o arquivo para recuperar as notas."));
-  var bb = el("div", "btns");
-  var ex = el("button", "btn ghost", "Exportar notas"); ex.type = "button";
-  ex.addEventListener("click", function(){
-    var blob = new Blob([JSON.stringify(notas, null, 1)], {type:"application/json"});
-    var a = document.createElement("a"); a.href = URL.createObjectURL(blob);
-    a.download = "notas-inss-" + new Date().toISOString().slice(0, 10) + ".json";
-    document.body.appendChild(a); a.click(); a.remove();
-    bmsg.textContent = "Arquivo de notas gerado. Confira a pasta de downloads.";
-  });
-  var imLabel = el("label", "btn ghost", "Importar notas"); imLabel.setAttribute("for", "importFile");
-  var im = el("input"); im.type = "file"; im.id = "importFile"; im.accept = "application/json,.json"; im.hidden = true;
-  im.addEventListener("change", function(){
-    var f = im.files && im.files[0]; if(!f) return;
-    f.text().then(function(t){
-      var v = JSON.parse(t); if(!v || typeof v !== "object") throw new Error();
-      Object.keys(v).forEach(function(k){
-        var r = v[k]; if(!r || typeof r !== "object") return;
-        var o = notas[k];
-        if(!o || (r.tentativas || 0) >= (o.tentativas || 0)) notas[k] = r;
-        if(local) fetch("api/notas", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({id:k, registro:notas[k]})}).catch(function(){});
-      });
-      lsSet("inss-notas", notas); renderHome();
-    }).catch(function(){ bmsg.textContent = "Esse arquivo não é um backup de notas válido."; });
-  });
-  bb.appendChild(ex); bb.appendChild(imLabel); bk.appendChild(bb); bk.appendChild(im);
-  var bmsg = el("div", "small muted"); bmsg.setAttribute("role", "status"); bk.appendChild(bmsg);
-  if(dbState !== "conta") app.appendChild(bk);
-
-  var docs = el("section", "card");
-  docs.appendChild(el("h3", null, "Documentos do curso"));
-  var ul = el("div", "stack");
-  DOCS.forEach(function(d){ var a = el("a", null, d[0]); a.href = d[1]; a.target = "_blank"; a.rel = "noopener"; ul.appendChild(a); });
-  docs.appendChild(ul); app.appendChild(docs);
-}
-
-/* ---------- plano integrado: hoje, revisões e concursos ---------- */
-var DAY = 864e5;
+var DAY = 864e5, aba = 0, homeDay = "";
+var DIAS = ["domingo", "segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado"];
 function isoLocal(d){ var m = d.getMonth() + 1, dd = d.getDate(); return d.getFullYear() + "-" + (m < 10 ? "0" : "") + m + "-" + (dd < 10 ? "0" : "") + dd; }
 function brDate(iso){ var p = iso.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; }
+function diasAte(iso){ return Math.round((Date.parse(iso + "T00:00:00Z") - Date.parse(isoLocal(new Date()) + "T00:00:00Z")) / DAY); }
+function feita(id){ return !!(notas[id] && notas[id].total); }
+function pronta(id){ return ready.indexOf(id) >= 0; }
+function eachAula(d, fn){ d.modulos.forEach(function(m){ m.aulas.forEach(function(a){ fn(a, m, a[0].toLowerCase()); }); }); }
+function plural(n, um, varios){ return n + " " + (n === 1 ? um : varios); }
+function mais(titulo, lado){
+  var d = el("details", "mais"), s = el("summary"); s.appendChild(el("span", null, titulo)); if(lado) s.appendChild(el("small", null, lado));
+  d.appendChild(s); return d;
+}
+
+function renderHome(){
+  cur = null; bar.classList.remove("show"); app.textContent = "";
+  var d = new Date(); homeDay = isoLocal(d);
+  var top = el("header", "top");
+  top.appendChild(el("h1", null, "Central de estudos"));
+  top.appendChild(el("span", "muted", DIAS[d.getDay()] + ", " + brDate(homeDay)));
+  app.appendChild(top);
+  if(plano){ renderToday(); renderReviews(); renderConcursos(); }
+  renderAulas();
+  renderConsulta();
+}
+
+/* ---------- plano: fase e dia ---------- */
 // plano.fases: [{nome, inicio, fim, semana, ...}] escolhida pela data de hoje; sem fases, usa plano.fase + plano.semana
 function curFase(){
   if(!plano) return null;
@@ -375,66 +289,96 @@ function todayPlan(){
   for(var i = 0; i < f.semana.length; i++) if(f.semana[i].dia === w) return f.semana[i];
   return null;
 }
-function discName(code){
-  var n = null; ((catalog && catalog.disciplinas) || []).forEach(function(d){ if(d.id === code) n = d.nome; });
-  return n;
-}
 function findAula(code){
   var r = null;
-  catalog.disciplinas.forEach(function(d){ d.modulos.forEach(function(m){ m.aulas.forEach(function(a){ if(a[0] === code) r = a; }); }); });
+  catalog.disciplinas.forEach(function(d){ eachAula(d, function(a, m){ if(a[0] === code) r = {a:a, d:d, m:m}; }); });
   return r;
 }
-function nextIn(disc){
-  var r = null;
-  catalog.disciplinas.forEach(function(d){ if(d.id !== disc) return; d.modulos.forEach(function(m){ m.aulas.forEach(function(a){
-    var id = a[0].toLowerCase(); if(!r && !(notas[id] && notas[id].total)) r = a;
-  }); }); });
-  return r;
+// Aulas de hoje. A aula cujo primeiro teste foi feito hoje continua na lista, marcada como feita.
+// Normal: uma aula por disciplina do dia. Com "sequencia": N, as N próximas na ordem das disciplinas (no máximo uma de diagnóstico).
+function aulasDeHoje(){
+  var t = todayPlan(), hoje = isoLocal(new Date()), out = []; if(!t) return out;
+  var seq = t.sequencia || 0, fila = [];
+  (t.disc || []).forEach(function(code){
+    catalog.disciplinas.forEach(function(d){
+      if(d.id !== code) return;
+      var fez = [], falta = [];
+      eachAula(d, function(a, m, id){
+        var n = notas[id];
+        if(!feita(id)) falta.push({a:a, d:d, m:m, id:id});
+        else if(isoLocal(new Date(n.primeira || n.quando)) === hoje) fez.push({a:a, d:d, m:m, id:id, ok:true});
+      });
+      if(!seq){ out = out.concat(fez.length ? fez : falta.slice(0, 1)); return; }
+      out = out.concat(fez); fila = fila.concat(code === "DE" ? falta.slice(0, fez.length ? 0 : 1) : falta);
+    });
+  });
+  return seq ? out.concat(fila.slice(0, Math.max(0, seq - out.length))) : out;
 }
-function aulaRow(a){
-  var id = a[0].toLowerCase(), on = ready.indexOf(id) >= 0;
-  var r = el(on ? "a" : "div", "next" + (on ? "" : " off")); if(on) r.href = "#" + id;
-  r.appendChild(el("span", "code", a[0])); r.appendChild(el("span", null, a[1]));
-  var p = pillFor(id); r.appendChild(el("span", p[0], p[1])); return r;
+function valePara(d, m){
+  if(d.nucleo === "bacen") return "Banco Central";
+  if(d.nucleo === "pausa") return "INSS";
+  return /^Também cai no BACEN/.test(m.tag || "") ? "Receita e Banco Central" : "Receita";
 }
 
 function renderToday(){
-  var t = todayPlan(), f = curFase() || {}, bl = (t && t.blocos) || f.blocos || ["1h30", "30 min"];
-  var c = el("section", "card today");
-  c.appendChild(el("span", "kicker", (f.nome ? f.nome + " · " : "") + (t ? "hoje, " + t.nome.toLowerCase() : "hoje")));
+  var t = todayPlan(), f = curFase() || {}, itens = aulasDeHoje();
+  var c = el("section", "hoje"); c.id = "hoje";
+  var faltam = itens.filter(function(x){ return !x.ok; });
+  if(itens.length){
+    c.appendChild(el("h2", null, itens.length === 1 ? "Aula de hoje" : "Aulas de hoje"));
+    c.appendChild(el("p", "sub", !faltam.length ? "Você terminou as aulas de hoje." : faltam.length === itens.length ? "Faça nesta ordem. Cada aula termina com um teste."
+      : (itens.length - faltam.length) + " de " + itens.length + " feitas. Continue na próxima."));
+    var ol = el("ol", "passos");
+    itens.forEach(function(x, i){
+      var on = pronta(x.id), li = el("li"), p = el(on ? "a" : "div", "passo" + (x.ok ? " feito" : "")); if(on) p.href = "#" + x.id;
+      p.appendChild(el("span", "n", x.ok ? "✓" : String(i + 1)));
+      p.appendChild(el("b", null, x.d.nome));
+      p.appendChild(el("span", null, x.a[1]));
+      p.appendChild(el("span", "meta", "Aula " + x.a[0] + " · " + valePara(x.d, x.m)));
+      if(x.ok) p.appendChild(el("span", "acao", "Feita, " + notas[x.id].melhor + " de " + notas[x.id].total + " acertos"));
+      else if(on) p.appendChild(el("span", "acao", "Abrir aula"));
+      else {
+        var msg = "criar a aula " + x.a[0], w = el("span", "meta", "Ainda não foi criada. Peça no chat: “" + msg + "”."), b = el("button", "btn ghost", "Copiar pedido");
+        b.type = "button";
+        b.addEventListener("click", function(){
+          var ok = navigator.clipboard ? navigator.clipboard.writeText(msg) : Promise.reject();
+          ok.then(function(){ b.textContent = "Copiado"; }, function(){ b.textContent = "Copie o texto acima"; });
+        });
+        p.appendChild(w); p.appendChild(b);
+      }
+      li.appendChild(p); ol.appendChild(li);
+    });
+    c.appendChild(ol);
+    var ir = faltam.filter(function(x){ return pronta(x.id); })[0];
+    if(ir){ var go = el("a", "btn go", (faltam.length === itens.length ? "Começar pela " : "Continuar com a ") + ir.a[0]); go.href = "#" + ir.id; c.appendChild(go); }
+  } else {
+    c.appendChild(el("h2", null, t ? t.titulo : "Hoje é livre"));
+    if(!t) c.appendChild(el("p", "sub", "O plano não tem atividade marcada para hoje."));
+  }
   if(t){
-    c.appendChild(el("h2", null, t.titulo));
-    [["Bloco 1 · " + bl[0], t.bloco1], ["Bloco 2 · " + bl[1], t.bloco2]].forEach(function(b){
-      var x = el("div", "blk"); x.appendChild(el("b", null, b[0])); x.appendChild(el("p", null, b[1])); c.appendChild(x);
-    });
+    var bl = f.blocos || [], partes = [t.bloco1, t.bloco2], box = c;
+    if(itens.length){ box = el("details"); box.appendChild(el("summary", null, "Como dividir o tempo de hoje")); c.appendChild(box); }
+    partes.forEach(function(txt, i){ if(txt){ var p = el("p"); if(!t.blocos) p.appendChild(el("strong", null, (bl[i] || "Parte " + (i + 1)) + ": ")); p.appendChild(document.createTextNode(txt)); box.appendChild(p); } });
     if(t.dia === 0 && (plano.revisoes30 || []).indexOf(isoLocal(new Date())) >= 0)
-      c.appendChild(el("p", "status", "Hoje é dia de revisão de 30 dias: troque o simulado pela revisão das aulas de um mês atrás."));
-    (t.disc || []).forEach(function(code){
-      var a = nextIn(code); if(!a) return;
-      c.appendChild(el("p", "small muted", "Próxima aula de " + (DNAMES[code] || discName(code) || code) + ":"));
-      c.appendChild(aulaRow(a));
-      if(ready.indexOf(a[0].toLowerCase()) < 0) c.appendChild(el("p", "small muted", "Peça no chat: “criar a aula " + a[0] + "”."));
-    });
+      c.appendChild(el("p", null, "Hoje é dia de revisão de 30 dias: troque o simulado pela revisão das aulas de um mês atrás."));
   }
-  var det = el("details", "more"); det.appendChild(el("summary", null, "Semana inteira e meta da fase"));
-  var ul = el("ul", "week");
-  (f.semana || []).slice().sort(function(a, b){ return (a.dia + 6) % 7 - (b.dia + 6) % 7; }).forEach(function(s){
-    var li = el("li", s === t ? "now" : null); li.appendChild(el("span", null, s.nome)); li.appendChild(el("span", null, s.titulo)); ul.appendChild(li);
-  });
-  det.appendChild(ul);
-  var info = el("div", "stack"); info.style.marginTop = "10px";
-  [f.periodo, f.carga, f.divisao, f.meta].concat(f.regras || []).forEach(function(s){ if(s) info.appendChild(el("p", "small muted", s)); });
-  det.appendChild(info);
-  if(plano.fases && plano.fases.length > 1){
-    det.appendChild(el("p", "small", "Fases do plano"));
-    var fl = el("ul", "week wide");
-    plano.fases.forEach(function(x){
-      var li = el("li", x === f ? "now" : null); li.appendChild(el("span", null, brDate(x.inicio).slice(0, 5) + " a " + brDate(x.fim).slice(0, 5))); li.appendChild(el("span", null, x.nome)); fl.appendChild(li);
-    });
-    det.appendChild(fl);
-  }
-  c.appendChild(det);
   app.appendChild(c);
+
+  var s = mais("Semana inteira"), inn = el("div", "dentro"), ul = el("ul", "week");
+  (f.semana || []).slice().sort(function(a, b){ return (a.dia + 6) % 7 - (b.dia + 6) % 7; }).forEach(function(x){
+    var li = el("li", x === t ? "now" : null); li.appendChild(el("span", null, x === t ? "Hoje" : x.nome)); li.appendChild(el("span", null, x.titulo)); ul.appendChild(li);
+  });
+  inn.appendChild(ul); s.appendChild(inn); app.appendChild(s);
+}
+
+function aulaRow(a, sub){
+  var id = a[0].toLowerCase(), on = pronta(id), n = notas[id];
+  var r = el(on ? "a" : "div", "row" + (on ? "" : " off")); if(on) r.href = "#" + id;
+  r.appendChild(el("span", "code", a[0]));
+  var tx = el("span", null, a[1]); if(sub) tx.appendChild(el("small", null, sub)); r.appendChild(tx);
+  var p = feita(id) ? pct(n.melhor, n.total) : 0;
+  r.appendChild(feita(id) ? el("span", "pill " + (p >= 70 ? "good" : p >= 50 ? "mid" : "low"), n.melhor + "/" + n.total) : el("span", "pill" + (on ? " ready" : ""), on ? "Abrir" : "Em breve"));
+  return r;
 }
 
 function renderReviews(){
@@ -449,56 +393,167 @@ function renderReviews(){
     else if(age >= 7){ if(last < first + 6 * DAY) g.d7.push(id); }
     else if(age >= 1 && age <= 2 && (n.tentativas || 1) === 1) g.d1.push(id);
   });
-  var c = el("section", "card");
-  c.appendChild(el("span", "kicker", "Revisões pendentes"));
-  var any = g.d1.length + g.d7.length + g.d30.length;
-  if(!any) c.appendChild(el("p", "muted", "Nada pendente hoje. Cada aula volta aqui 1, 7 e 30 dias depois do primeiro teste."));
+  var q = g.d1.length + g.d7.length + g.d30.length; if(!q) return;
+  var c = mais("Revisões pendentes", plural(q, "aula", "aulas")), box = el("div", "dentro");
   [["d1", "24 horas: releia o resumo e as questões erradas"], ["d7", "7 dias: refaça o teste da aula"], ["d30", "30 dias: refaça o teste e escreva um resumo de uma página"]].forEach(function(k){
     if(!g[k[0]].length) return;
     var grp = el("div", "revgrp"); grp.appendChild(el("h3", null, k[1]));
-    g[k[0]].forEach(function(id){ grp.appendChild(aulaRow(findAula(id.toUpperCase()) || [id.toUpperCase(), notas[id].titulo || ""])); });
-    c.appendChild(grp);
+    g[k[0]].forEach(function(id){ var x = findAula(id.toUpperCase()); grp.appendChild(aulaRow(x ? x.a : [id.toUpperCase(), notas[id].titulo || ""])); });
+    box.appendChild(grp);
   });
-  var today = isoLocal(new Date()), nx = (plano.revisoes30 || []).filter(function(d){ return d >= today; })[0];
-  if(nx) c.appendChild(el("p", "small muted", "Próximo domingo de revisão de 30 dias: " + brDate(nx) + "."));
-  app.appendChild(c);
+  c.appendChild(box); app.appendChild(c);
 }
 
+/* ---------- concursos ---------- */
 function renderConcursos(){
-  var c = el("section", "card");
-  c.appendChild(el("span", "kicker", "Situação dos concursos"));
-  c.appendChild(el("p", "small muted", "Conferida em " + (plano.atualizado || "–") + ". Oficial: ato ou comunicado do órgão. Previsão: informado pelo órgão, ainda sem ato."));
-  var list = el("div");
+  var s = el("section", "sec"), g = el("div", "concs"), hoje = isoLocal(new Date());
+  s.appendChild(el("h2", null, "Seus concursos"));
   (plano.concursos || []).forEach(function(k){
-    var x = el("div", "conc"); x.appendChild(el("b", null, k.nome));
-    var l1 = el("div", "line"); l1.appendChild(el("span", null, k.situacao)); if(k.rotulo) l1.appendChild(el("span", "pill ofi", k.rotulo)); x.appendChild(l1);
-    var l2 = el("div", "line"); l2.appendChild(el("span", null, k.marco)); if(k.marcoRotulo) l2.appendChild(el("span", "pill prev", k.marcoRotulo));
-    if(k.data){
-      var left = Math.round((Date.parse(k.data + "T00:00:00") - Date.parse(isoLocal(new Date()) + "T00:00:00")) / DAY);
-      l2.appendChild(el("span", "muted small", left > 1 ? "prazo em " + left + " dias" : left === 1 ? "prazo amanhã" : left === 0 ? "prazo hoje" : "prazo vencido: confira se o edital saiu"));
+    if(!k.prova) return;
+    var c = el("article", "conc"), n = diasAte(k.prova);
+    var h = el("div"); h.appendChild(el("h3", null, k.nome)); if(k.cargo) h.appendChild(el("p", "muted", k.cargo)); c.appendChild(h);
+    var fl = el("div", "falta");
+    if(n > 0){ fl.appendChild(el("b", null, String(n))); fl.appendChild(el("span", null, (n === 1 ? "dia" : "dias") + " para a prova, em " + brDate(k.prova))); }
+    else fl.appendChild(el("span", null, n === 0 ? "A prova é hoje." : "Prova feita em " + brDate(k.prova) + "."));
+    c.appendChild(fl);
+    var pz = (plano.prazos || []).filter(function(p){ return p.concurso === k.nome && p.data >= hoje; });
+    if(pz.length){
+      var ul = el("ul", "prazos");
+      pz.forEach(function(p){ var li = el("li", diasAte(p.data) <= 10 ? "perto" : null); li.appendChild(el("b", null, brDate(p.data).slice(0, 5))); li.appendChild(el("span", null, p.texto)); ul.appendChild(li); });
+      c.appendChild(ul);
     }
-    x.appendChild(l2); list.appendChild(x);
+    if(k.inscricao && pz.length){ var a = el("a", null, "Página da inscrição"); a.href = k.inscricao; a.target = "_blank"; a.rel = "noopener"; c.appendChild(a); }
+    var ix = abasDe().map(function(x){ return x.nome; }).indexOf(k.nome);
+    if(ix >= 0){
+      var b = el("button", "btn ghost", "Ver as aulas"); b.type = "button";
+      b.addEventListener("click", function(){ aba = ix; pintaAulas(); document.getElementById("aulas").scrollIntoView({block:"start"}); });
+      c.appendChild(b);
+    }
+    g.appendChild(c);
   });
-  c.appendChild(list);
-  var hoje = isoLocal(new Date()), pz = (plano.prazos || []).filter(function(p){ return p.data >= hoje; });
-  if(pz.length){
-    c.appendChild(el("h3", null, "Próximos prazos de inscrição"));
-    var pl = el("ul", "week wide");
-    pz.forEach(function(p){
-      var left = Math.round((Date.parse(p.data + "T00:00:00") - Date.parse(hoje + "T00:00:00")) / DAY);
-      var li = el("li", left <= 7 ? "now" : null);
-      li.appendChild(el("span", null, brDate(p.data).slice(0, 5) + (left === 0 ? " · hoje" : left === 1 ? " · amanhã" : " · em " + left + " dias")));
-      li.appendChild(el("span", null, p.texto)); pl.appendChild(li);
-    });
-    c.appendChild(pl);
-  }
-  if(plano.alvo) c.appendChild(el("p", "small", plano.alvo));
-  if(plano.documento){
-    var a = el("a", "btn ghost", "Abrir o plano completo"); a.href = plano.documento; a.target = "_blank"; a.rel = "noopener";
-    var w = el("div", "btns"); w.appendChild(a); c.appendChild(w);
-  }
-  app.appendChild(c);
+  s.appendChild(g); app.appendChild(s);
 }
+
+/* ---------- aulas por concurso ---------- */
+function abasDe(){
+  return [
+    {nome:"Receita Federal", curto:"Receita", grupos:[["Específicos, peso 2", "especificos"], ["Básicos, peso 1", "basicos"]]},
+    {nome:"Banco Central", curto:"Banco Central", grupos:[["Dados e legislação", "bacen"], ["Aulas da Receita que também valem aqui", "comum"]]},
+    {nome:"INSS", curto:"INSS", grupos:[["Em pausa até a prova do Banco Central", "pausa"]]}
+  ];
+}
+function discsDe(nucleo){
+  if(nucleo !== "comum") return catalog.disciplinas.filter(function(d){ return d.nucleo === nucleo; });
+  return catalog.disciplinas.map(function(d){
+    return {id:d.id, nome:d.nome, nucleo:d.nucleo, modulos:d.nucleo === "bacen" ? [] : d.modulos.filter(function(m){ return /^Também cai no BACEN/.test(m.tag || ""); })};
+  }).filter(function(d){ return d.modulos.length; });
+}
+function renderAulas(){ var s = el("section", "sec"); s.id = "aulas"; app.appendChild(s); pintaAulas(); }
+function pintaAulas(){
+  var s = document.getElementById("aulas"); s.textContent = "";
+  s.appendChild(el("h2", null, "Aulas"));
+  var tabs = el("div", "abas"), lista = abasDe(), at = lista[aba];
+  lista.forEach(function(x, i){
+    var b = el("button", null, x.curto); b.type = "button"; b.setAttribute("aria-pressed", i === aba ? "true" : "false");
+    b.addEventListener("click", function(){ aba = i; pintaAulas(); document.querySelectorAll(".abas button")[i].focus(); }); tabs.appendChild(b);
+  });
+  s.appendChild(tabs);
+
+  var fazer = [], fez = [], total = 0;
+  at.grupos.forEach(function(g){ discsDe(g[1]).forEach(function(d){ eachAula(d, function(a, m, id){
+    total++; if(feita(id)) fez.push([a, d.nome]); else if(pronta(id)) fazer.push([a, d.nome]);
+  }); }); });
+  s.appendChild(el("p", "muted", plural(fez.length, "aula feita", "aulas feitas") + " de " + total + "."));
+  if(fazer.length){
+    s.appendChild(el("h3", "grupo", "Prontas para estudar"));
+    var l = el("div", "lista"); fazer.forEach(function(x){ l.appendChild(aulaRow(x[0], x[1])); }); s.appendChild(l);
+  } else s.appendChild(el("p", null, "Nenhuma aula nova pronta aqui. Peça no chat pelo código, como “criar a aula " + (primeiraFalta(at) || "DT02") + "”."));
+  if(fez.length){
+    var df = mais("Aulas feitas, para refazer", String(fez.length)); fez.forEach(function(x){ df.appendChild(aulaRow(x[0], x[1])); }); s.appendChild(df);
+  }
+  at.grupos.forEach(function(g){
+    s.appendChild(el("h3", "grupo", g[0]));
+    discsDe(g[1]).forEach(function(d){
+      var n = 0, c = 0; eachAula(d, function(a, m, id){ n++; if(feita(id)) c++; });
+      var det = mais(d.nome, c + " de " + n);
+      d.modulos.forEach(function(m){
+        det.appendChild(el("div", "mod", m.nome + (m.tag && !(g[1] === "comum") ? " (" + m.tag + ")" : "")));
+        m.aulas.forEach(function(a){ det.appendChild(aulaRow(a)); });
+      });
+      s.appendChild(det);
+    });
+  });
+}
+function primeiraFalta(at){
+  var r = null; at.grupos.forEach(function(g){ discsDe(g[1]).forEach(function(d){ eachAula(d, function(a, m, id){ if(!r && !pronta(id)) r = a[0]; }); }); }); return r;
+}
+
+/* ---------- consulta: plano, diagnóstico, notas e documentos ---------- */
+function renderConsulta(){
+  var s = el("section", "sec"); s.appendChild(el("h2", null, "Consulta")); app.appendChild(s);
+  var f = curFase();
+  if(f){
+    var p = mais("Plano e metas"), b = el("div", "dentro");
+    b.appendChild(el("h3", null, f.nome || "Fase atual"));
+    [f.periodo, f.carga, f.divisao, f.meta].concat(f.regras || []).forEach(function(x){ if(x) b.appendChild(el("p", null, x)); });
+    if((plano.fases || []).length > 1){
+      b.appendChild(el("h3", null, "Fases"));
+      var fl = el("ul", "week wide");
+      plano.fases.forEach(function(x){ var li = el("li", x === f ? "now" : null); li.appendChild(el("span", null, brDate(x.inicio).slice(0, 5) + " a " + brDate(x.fim).slice(0, 5))); li.appendChild(el("span", null, x.nome.replace(/^Fase \d+ · /, ""))); fl.appendChild(li); });
+      b.appendChild(fl);
+    }
+    var nx = (plano.revisoes30 || []).filter(function(d){ return d >= isoLocal(new Date()); })[0];
+    if(nx) b.appendChild(el("p", "muted", "Próximo domingo de revisão de 30 dias: " + brDate(nx) + "."));
+    p.appendChild(b); s.appendChild(p);
+
+    var e = mais("Vagas e situação dos editais"), eb = el("div", "dentro");
+    (plano.concursos || []).forEach(function(k){
+      var x = el("div"); x.appendChild(el("h3", null, k.nome)); x.appendChild(el("p", null, k.situacao)); x.appendChild(el("p", "muted", k.marco + (k.marcoRotulo ? " (" + k.marcoRotulo.toLowerCase() + ")" : ""))); eb.appendChild(x);
+    });
+    (catalog.nucleos || []).forEach(function(k){ if(k.id !== "pausa" && k.desc){ var x = el("div"); x.appendChild(el("h3", null, k.nome)); x.appendChild(el("p", null, k.desc)); eb.appendChild(x); } });
+    eb.appendChild(el("p", "muted small", "Conferido em " + (plano.atualizado || "–") + ".")); e.appendChild(eb); s.appendChild(e);
+  }
+
+  var dn = notas.diagnostico, dg = mais("Teste diagnóstico", dn && dn.total ? dn.melhor + "/" + dn.total : "40 questões"), db1 = el("div", "dentro");
+  db1.appendChild(el("p", null, dn && dn.total ? "Última nota: " + dn.ultima + "/" + dn.total + ". Tentativas: " + dn.tentativas + "." : "Mede de onde você parte. Leva de 40 a 60 minutos."));
+  var da = el("a", "btn ghost", dn && dn.total ? "Refazer o diagnóstico" : "Fazer o diagnóstico"); da.href = "#diagnostico"; var dw = el("div", "btns"); dw.appendChild(da); db1.appendChild(dw); dg.appendChild(db1); s.appendChild(dg);
+
+  var nt = mais("Notas e backup"), bk = el("div", "dentro");
+  bk.appendChild(el("p", null, dbState === "pasta" ? "Suas notas ficam no arquivo notas.json, na pasta do curso." : dbState === "conta" ? "Suas notas ficam salvas na sua conta e aparecem em qualquer aparelho."
+    : dbState === "local" ? "Suas notas ficam só neste navegador. Exporte de vez em quando e importe o arquivo se trocar de aparelho ou limpar os dados." : "Conectando ao registro de notas…"));
+  var bmsg = el("div", "small muted"); bmsg.setAttribute("role", "status");
+  var bb = el("div", "btns"), ex = el("button", "btn ghost", "Exportar notas"); ex.type = "button";
+  ex.addEventListener("click", function(){
+    var blob = new Blob([JSON.stringify(notas, null, 1)], {type:"application/json"});
+    var a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+    a.download = "notas-inss-" + isoLocal(new Date()) + ".json";
+    document.body.appendChild(a); a.click(); a.remove();
+    bmsg.textContent = "Arquivo de notas gerado. Confira a pasta de downloads.";
+  });
+  var im = el("input"); im.type = "file"; im.id = "importFile"; im.accept = "application/json,.json"; im.hidden = true;
+  var ib = el("button", "btn ghost", "Importar notas"); ib.type = "button"; ib.addEventListener("click", function(){ im.click(); });
+  im.addEventListener("change", function(){
+    var file = im.files && im.files[0]; if(!file) return;
+    file.text().then(function(t){
+      var v = JSON.parse(t); if(!v || typeof v !== "object") throw new Error();
+      Object.keys(v).forEach(function(k){
+        var r = v[k]; if(!r || typeof r !== "object") return;
+        var o = notas[k];
+        if(!o || (r.tentativas || 0) >= (o.tentativas || 0)) notas[k] = r;
+        if(local) fetch("api/notas", {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify({id:k, registro:notas[k]})}).catch(function(){});
+      });
+      lsSet("inss-notas", notas); renderHome();
+    }).catch(function(){ bmsg.textContent = "Esse arquivo não é um backup de notas válido."; });
+  });
+  if(dbState !== "conta"){ bb.appendChild(ex); bb.appendChild(ib); bk.appendChild(bb); bk.appendChild(im); bk.appendChild(bmsg); }
+  nt.appendChild(bk); s.appendChild(nt);
+
+  var dc = mais("Editais e documentos"), ul = el("div", "dentro");
+  DOCS.forEach(function(d){ var a = el("a", null, d[0]); a.href = d[1]; a.target = "_blank"; a.rel = "noopener"; ul.appendChild(a); });
+  dc.appendChild(ul); s.appendChild(dc);
+}
+// Página deixada aberta de um dia para o outro: atualiza a aula de hoje ao voltar para ela
+document.addEventListener("visibilitychange", function(){ if(!document.hidden && homeDay && homeDay !== isoLocal(new Date())) refreshHome(); });
 
 /* ---------- aula e teste ---------- */
 function openItem(id){
@@ -617,6 +672,8 @@ function grade(){
   var home = el("a", "btn", "Voltar à Central"); home.href = "#inicio";
   bw.appendChild(again); bw.appendChild(home); res.appendChild(bw);
   saveNota(cur.id, rec);
+  var prox = plano ? aulasDeHoje().filter(function(x){ return !x.ok && pronta(x.id); })[0] : null;
+  if(prox){ home.className = "btn ghost"; var pb = el("a", "btn", "Próxima aula de hoje: " + prox.a[0]); pb.href = "#" + prox.id; bw.insertBefore(pb, again); }
   res.scrollIntoView({behavior:"smooth", block:"start"});
 }
 
