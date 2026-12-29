@@ -1,0 +1,130 @@
+{
+ "id": "dt02",
+ "titulo": "Princípios tributários",
+ "disciplina": "Direito Tributário",
+ "modulo": "Módulo 1 · Sistema tributário",
+ "atualizado": "28/12/2026",
+ "html": "<div class=\"box\"><b>Objetivo da aula</b>Ao final, você vai saber o que cada princípio proíbe, quando um tributo novo ou aumentado pode ser cobrado e quais são as exceções. As exceções são a parte mais cobrada. Corresponde ao tema limitações do poder de tributar do edital. As imunidades ficam para a DT03.</div>\n<h2>1. Visão geral</h2>\n<p>Os princípios são <strong>limites ao poder de tributar</strong>. A maioria está no art. 150 da Constituição e vale para União, Estados, DF e Municípios.</p>\n<div class=\"tablewrap\"><table>\n<tr><th>Princípio</th><th>O que proíbe ou exige</th><th>CF</th></tr>\n<tr><td><strong>Legalidade</strong></td><td>Criar ou aumentar tributo sem lei</td><td>150, I</td></tr>\n<tr><td><strong>Isonomia</strong></td><td>Tratar de forma desigual quem está em situação equivalente</td><td>150, II</td></tr>\n<tr><td><strong>Irretroatividade</strong></td><td>Cobrar por fato anterior à vigência da lei</td><td>150, III, a</td></tr>\n<tr><td><strong>Anterioridade anual</strong></td><td>Cobrar no mesmo ano em que a lei foi publicada</td><td>150, III, b</td></tr>\n<tr><td><strong>Anterioridade nonagesimal</strong></td><td>Cobrar antes de 90 dias da publicação da lei</td><td>150, III, c</td></tr>\n<tr><td><strong>Não confisco</strong></td><td>Usar tributo com efeito de confisco</td><td>150, IV</td></tr>\n<tr><td><strong>Liberdade de tráfego</strong></td><td>Limitar a circulação de pessoas ou bens com tributo interestadual ou intermunicipal</td><td>150, V</td></tr>\n<tr><td><strong>Capacidade contributiva</strong></td><td>Graduar os impostos pela capacidade econômica, sempre que possível</td><td>145, § 1º</td></tr>\n</table></div>\n<h2>2. Legalidade</h2>\n<p>Só a lei cria, extingue, aumenta ou reduz tributo. Em regra, basta <strong>lei ordinária</strong>. O CTN (art. 97) reserva à lei também o fato gerador, o sujeito passivo, a base de cálculo, a alíquota, as penalidades e as hipóteses de exclusão, suspensão e extinção do crédito.</p>\n<h3>O que pode mudar sem lei</h3>\n<div class=\"tablewrap\"><table>\n<tr><th>Situação</th><th>Base</th></tr>\n<tr><td>Alíquotas de <strong>II, IE, IPI e IOF</strong>, por ato do Executivo, nas condições e limites da lei</td><td>CF, art. 153, § 1º</td></tr>\n<tr><td>Reduzir e restabelecer a alíquota da <strong>Cide-Combustíveis</strong>, por ato do Executivo</td><td>CF, art. 177, § 4º, I, b</td></tr>\n<tr><td>Alíquotas do <strong>ICMS-combustíveis</strong> de incidência única, por deliberação dos Estados e do DF</td><td>CF, art. 155, § 4º, IV</td></tr>\n<tr><td><strong>Atualização monetária</strong> da base de cálculo, dentro do índice oficial</td><td>CTN, art. 97, § 2º; Súmula 160 do STJ</td></tr>\n<tr><td>Mudança do <strong>prazo de pagamento</strong></td><td>Não está na lista do art. 97 do CTN</td></tr>\n</table></div>\n<div class=\"box trap\"><b>Pegadinha</b>No II, IE, IPI e IOF, o Executivo altera só a <strong>alíquota</strong>. Base de cálculo e fato gerador continuam dependendo de lei.</div>\n<div class=\"box\"><b>IPTU depois da reforma</b>O Executivo municipal pode atualizar a base de cálculo do IPTU, seguindo critérios fixados em <strong>lei municipal</strong> (CF, art. 156, § 1º, III, incluído pela EC 132/2023). Sem esses critérios em lei, o decreto só pode corrigir pelo índice oficial.</div>\n<h3>Medida provisória</h3>\n<ul>\n<li><strong>Pode</strong> criar ou aumentar tributo que dependa de lei ordinária.</li>\n<li><strong>Não pode</strong> tratar de matéria de lei complementar (CF, art. 62, § 1º, III). Exemplo: empréstimo compulsório.</li>\n<li>Se criar ou aumentar <strong>imposto</strong>, só produz efeitos no ano seguinte se for <strong>convertida em lei até o último dia do ano</strong> em que foi editada. Ficam fora dessa regra II, IE, IPI, IOF e imposto extraordinário de guerra (art. 62, § 2º).</li>\n</ul>\n<h3>Benefício fiscal também exige lei</h3>\n<p>Isenção, redução de base de cálculo, crédito presumido, anistia e remissão só podem ser concedidos por <strong>lei específica</strong> (CF, art. 150, § 6º).</p>\n<h2>3. Irretroatividade</h2>\n<p>A lei que cria ou aumenta tributo só alcança fatos geradores ocorridos <strong>depois</strong> do início da sua vigência. A Constituição não traz exceção para criar ou aumentar tributo.</p>\n<p>O CTN (art. 106) permite que a lei atinja o passado em dois casos:</p>\n<ul>\n<li><strong>Lei expressamente interpretativa</strong>, sem aplicar penalidade pela infração aos dispositivos interpretados.</li>\n<li><strong>Lei mais benéfica sobre infração ou penalidade</strong>, se o ato <strong>não estiver definitivamente julgado</strong>.</li>\n</ul>\n<div class=\"box trap\"><b>Pegadinha</b>A retroatividade benéfica vale para a <strong>multa</strong>, não para o <strong>tributo</strong>. Se a alíquota caiu de 20% para 10%, o fato antigo continua com 20%. Se a multa caiu de 75% para 50%, vale a de 50%, quando não há decisão definitiva.</div>\n<h2>4. Anterioridade: anual e 90 dias</h2>\n<p>As duas regras existem para evitar surpresa e, em geral, <strong>valem juntas</strong>: cobra-se na data que ficar <strong>mais distante</strong>. Para o STF, a anterioridade é garantia individual do contribuinte e, por isso, cláusula pétrea (ADI 939).</p>\n<div class=\"box\"><b>Exemplo com o ITR (segue as duas regras)</b>Lei publicada em 10/03/2026: os 90 dias acabam em junho, mas é preciso esperar o ano virar. Cobrança desde <strong>01/01/2027</strong>.<br>Lei publicada em 10/11/2026: o ano vira em janeiro, mas os 90 dias só acabam em fevereiro. Cobrança desde <strong>fevereiro de 2027</strong>.</div>\n<h3>As exceções (CF, art. 150, § 1º)</h3>\n<div class=\"tablewrap\"><table>\n<tr><th>Quando pode cobrar</th><th>Tributos</th></tr>\n<tr><td><strong>Imediatamente</strong><br>Sem esperar o ano nem os 90 dias</td><td>II, IE e IOF<br>Imposto extraordinário de guerra<br>Empréstimo compulsório de calamidade ou guerra</td></tr>\n<tr><td><strong>Só depois de 90 dias</strong><br>Não espera o ano virar</td><td>IPI<br>Contribuições da seguridade social, como CSLL e CBS (art. 195, § 6º)<br>Cide-Combustíveis e ICMS-combustíveis, no restabelecimento da alíquota</td></tr>\n<tr><td><strong>Só no ano seguinte</strong><br>Não espera os 90 dias</td><td>IR<br>Fixação da <strong>base de cálculo</strong> do IPVA e do IPTU</td></tr>\n<tr><td><strong>As duas regras</strong><br>Vale a data mais distante</td><td>Todos os outros: ITR, ICMS em geral, ISS, ITBI, ITCMD, IBS, Imposto Seletivo, taxas, empréstimo compulsório para investimento, <strong>alíquota</strong> do IPVA e do IPTU</td></tr>\n</table></div>\n<div class=\"box memo\"><b>Para memorizar</b><strong>Regular a economia ou emergência</strong> (II, IE, IOF, guerra, calamidade): já.<br><strong>IPI e seguridade</strong>: 90 dias.<br><strong>IR e base de IPVA e IPTU</strong>: 1º de janeiro.</div>\n<div class=\"box trap\"><b>Pegadinha</b><strong>IPI e IR são opostos.</strong> O IPI espera os 90 dias e não espera o ano. O IR espera o ano e não espera os 90 dias. Um aumento de IR publicado em 30 de dezembro vale já em 1º de janeiro.</div>\n<h3>O que o STF decidiu</h3>\n<ul>\n<li><strong>Cortar benefício fiscal conta como aumento.</strong> Se a redução ou a retirada do incentivo aumenta o tributo de forma indireta, aplica-se a anterioridade de cada tributo, com suas exceções (Tema 1383).</li>\n<li><strong>Mudar o prazo de pagamento não conta.</strong> Não se sujeita à anterioridade (Súmula Vinculante 50).</li>\n<li><strong>Reduzir ou extinguir tributo não espera.</strong> A regra só protege contra criação e aumento.</li>\n</ul>\n<h2>5. Isonomia e capacidade contributiva</h2>\n<ul>\n<li><strong>Isonomia:</strong> é proibido distinguir por <strong>ocupação profissional ou função</strong>. Uma isenção de IR só para juízes seria inconstitucional.</li>\n<li>Tratar diferente é possível quando há motivo razoável, como no Simples Nacional, que favorece micro e pequenas empresas.</li>\n<li><strong>Capacidade contributiva:</strong> quem pode mais paga mais. O texto fala em <strong>impostos</strong>, mas o STF admite aplicar a ideia a outros tributos, quando compatível.</li>\n<li>Para medir essa capacidade, a administração pode identificar patrimônio, rendimentos e atividades do contribuinte, <strong>respeitados os direitos individuais e nos termos da lei</strong>.</li>\n</ul>\n<p><strong>Progressividade</strong> é uma forma de aplicar a capacidade contributiva: a alíquota sobe com a base. A Constituição a prevê para IR, ITR, IPTU e ITCMD. No ITCMD, a EC 132/2023 a tornou <strong>obrigatória</strong>, conforme o valor do quinhão, do legado ou da doação.</p>\n<h2>6. Não confisco</h2>\n<p>O tributo não pode tomar parcela tão grande do patrimônio ou da renda que inviabilize a vida ou a atividade da pessoa. A Constituição não fixa percentual. A análise considera a <strong>carga total</strong> cobrada pelo mesmo ente.</p>\n<p>O STF aplica a proibição também às <strong>multas</strong>:</p>\n<div class=\"tablewrap\"><table>\n<tr><th>Multa</th><th>Limite sobre o débito</th><th>Tema</th></tr>\n<tr><td>Moratória (atraso)</td><td>20%</td><td>816</td></tr>\n<tr><td>Qualificada (sonegação, fraude ou conluio)</td><td>100%</td><td>863</td></tr>\n<tr><td>Qualificada, com reincidência</td><td>150%</td><td>863</td></tr>\n</table></div>\n<p>Os limites da multa qualificada valem até que lei complementar federal trate do assunto.</p>\n<h2>7. Liberdade de tráfego</h2>\n<p>É proibido usar tributo interestadual ou intermunicipal para dificultar a circulação de pessoas ou bens. A exceção é o <strong>pedágio</strong> pelo uso de vias conservadas pelo poder público. Para o STF, o pedágio é preço público, e não tributo (ADI 800). O ICMS interestadual também é válido, porque a própria Constituição o prevê.</p>\n<h3>Sanção política</h3>\n<p>O Fisco não pode apreender mercadoria para forçar o pagamento de tributo (<strong>Súmula 323 do STF</strong>).</p>\n<div class=\"box trap\"><b>Pegadinha para a Receita</b>Na <strong>importação</strong> é diferente. O STF considera constitucional condicionar o despacho aduaneiro ao pagamento da diferença de tributo apurada por arbitramento da autoridade fiscal (<strong>Tema 1042</strong>).</div>\n<h2>8. Princípios que protegem a federação</h2>\n<div class=\"tablewrap\"><table>\n<tr><th>Regra</th><th>A quem se dirige</th><th>CF</th></tr>\n<tr><td><strong>Uniformidade geográfica:</strong> tributo federal igual em todo o país. Exceção: incentivos para equilibrar o desenvolvimento entre regiões</td><td>União</td><td>151, I</td></tr>\n<tr><td>Não tributar a renda da dívida pública e a remuneração dos agentes dos outros entes acima do que cobra dos seus</td><td>União</td><td>151, II</td></tr>\n<tr><td><strong>Vedação da isenção heterônoma:</strong> não isentar tributo de outro ente</td><td>União</td><td>151, III</td></tr>\n<tr><td><strong>Não discriminação</strong> de bens e serviços pela procedência ou pelo destino</td><td>Estados, DF e Municípios</td><td>152</td></tr>\n</table></div>\n<div class=\"box trap\"><b>Pegadinha</b>Tratado internacional <strong>pode</strong> isentar tributo estadual ou municipal. Para o STF, quem assina é a República Federativa do Brasil, e não a União como ente interno (RE 229.096).</div>\n<h2>9. Novidades da EC 132/2023</h2>\n<p>A reforma escreveu novos princípios no art. 145:</p>\n<ul>\n<li><strong>§ 3º:</strong> simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente.</li>\n<li><strong>§ 4º:</strong> as mudanças na legislação tributária devem buscar <strong>atenuar efeitos regressivos</strong>, isto é, o peso maior sobre quem ganha menos.</li>\n</ul>\n<p>O IBS e a CBS seguem ainda a <strong>neutralidade</strong> e a <strong>não cumulatividade</strong> (art. 156-A, § 1º).</p>\n<h2>10. Resumo para revisão</h2>\n<ul>\n<li>Lei cria e aumenta. O Executivo mexe na alíquota de II, IE, IPI e IOF.</li>\n<li>Lei nova não alcança fato gerador passado. Multa mais leve pode retroagir, sem julgamento definitivo.</li>\n<li>Regra: ano seguinte <strong>e</strong> 90 dias.</li>\n<li>Já: II, IE, IOF, guerra e calamidade. Só 90 dias: IPI e seguridade. Só ano: IR e base de IPVA e IPTU.</li>\n<li>Cortar benefício exige anterioridade. Mudar prazo de pagamento, não.</li>\n<li>Multas: 20% por atraso, 100% com fraude e 150% com reincidência.</li>\n<li>União não isenta tributo de outro ente, mas tratado pode.</li>\n</ul>\n<details><summary>Treino de discursiva: tente responder em 20 linhas</summary><p>Em 20/10/2026, um decreto federal aumentou a alíquota do IPI, dentro dos limites da lei, e determinou a cobrança imediata. Analise a validade do aumento por decreto e a data da cobrança. Pontos esperados: exceção à legalidade (art. 153, § 1º); dispensa da anterioridade anual (art. 150, § 1º); exigência dos 90 dias (art. 150, III, c); conclusão de que o decreto é meio válido, mas a cobrança só pode começar em janeiro de 2027, ao fim dos 90 dias.</p></details>\n",
+ "questoes": [
+  {
+   "t": "Lei publicada em 15 de outubro de 2026 aumentou a alíquota do ITR. O aumento pode ser exigido:",
+   "o": [
+    "desde a publicação da lei",
+    "a partir de 1º de janeiro de 2027",
+    "depois de 90 dias da publicação, já em janeiro de 2027",
+    "a partir de 1º de janeiro de 2028",
+    "depois de 90 dias contados de 1º de janeiro de 2027"
+   ],
+   "a": 2,
+   "c": "O ITR segue as duas regras, e vale a data mais distante. O ano vira em 01/01/2027, mas os 90 dias contados de 15/10/2026 terminam em meados de janeiro (CF, art. 150, III, b e c)."
+  },
+  {
+   "t": "Decreto do Presidente da República, respeitados os limites da lei, aumentou a alíquota do IPI. Esse aumento:",
+   "o": [
+    "é válido e deve respeitar apenas a anterioridade de 90 dias",
+    "é inválido, pois só lei pode alterar alíquota de imposto",
+    "é válido e pode ser cobrado de imediato",
+    "é válido, mas só pode ser cobrado no ano seguinte",
+    "é inválido, pois o IPI exige lei complementar"
+   ],
+   "a": 0,
+   "c": "O Executivo pode alterar a alíquota do IPI (CF, art. 153, § 1º). O IPI está dispensado da anterioridade anual, mas não da nonagesimal (art. 150, § 1º)."
+  },
+  {
+   "t": "Lei publicada em 29 de dezembro aumentou o imposto de renda das pessoas físicas. À luz da Constituição, a nova regra pode alcançar os fatos geradores ocorridos:",
+   "o": [
+    "desde o início do ano da publicação",
+    "somente após 90 dias da publicação",
+    "somente a partir do segundo ano seguinte",
+    "a partir de 1º de janeiro do ano seguinte",
+    "desde o dia da publicação"
+   ],
+   "a": 3,
+   "c": "O IR respeita a anterioridade anual, mas é exceção à regra dos 90 dias (CF, art. 150, § 1º)."
+  },
+  {
+   "t": "Assinale a opção em que todos os tributos podem ser aumentados com cobrança imediata, sem anterioridade anual nem nonagesimal:",
+   "o": [
+    "IPI, IOF e IR",
+    "imposto de importação, IPI e ITR",
+    "imposto de exportação, IOF e CSLL",
+    "IOF, IR e taxa federal",
+    "imposto de importação, imposto de exportação e IOF"
+   ],
+   "a": 4,
+   "c": "II, IE e IOF estão nas duas listas de exceção do art. 150, § 1º. O IPI e a CSLL esperam 90 dias; o IR espera o ano seguinte; ITR e taxas seguem as duas regras."
+  },
+  {
+   "t": "Um contribuinte foi multado em 75% por infração tributária. Antes do julgamento definitivo, lei nova reduziu a multa para 50% e também reduziu a alíquota do tributo. Segundo o CTN, aplicam-se ao caso:",
+   "o": [
+    "a multa e a alíquota novas",
+    "a multa nova e a alíquota vigente na data do fato gerador",
+    "a multa antiga e a alíquota nova",
+    "a multa e a alíquota antigas",
+    "a multa nova, somente se o contribuinte já tiver pago o tributo"
+   ],
+   "a": 1,
+   "c": "A lei mais benéfica sobre penalidade retroage a ato não definitivamente julgado (CTN, art. 106, II). O tributo segue a lei vigente na data do fato gerador (art. 144)."
+  },
+  {
+   "t": "Um Estado revogou benefício fiscal de ICMS, o que elevou o imposto pago pelas empresas. Conforme a jurisprudência do STF, a revogação:",
+   "o": [
+    "produz efeitos imediatos, pois não houve mudança de alíquota",
+    "produz efeitos imediatos, pois benefício fiscal não gera expectativa",
+    "é proibida, pois benefício fiscal não pode ser retirado",
+    "deve observar a anterioridade, por ser aumento indireto do tributo",
+    "depende de autorização da União"
+   ],
+   "a": 3,
+   "c": "Tema 1383 do STF: a redução ou supressão de benefício que aumenta o tributo de forma indireta se sujeita à anterioridade geral e nonagesimal, observadas as exceções de cada tributo."
+  },
+  {
+   "t": "Norma federal antecipou a data de vencimento de um tributo, sem alterar o valor devido. Essa mudança:",
+   "o": [
+    "não se sujeita ao princípio da anterioridade",
+    "só vale no exercício financeiro seguinte",
+    "só vale depois de 90 dias",
+    "equivale a aumento de tributo",
+    "depende de lei complementar"
+   ],
+   "a": 0,
+   "c": "Súmula Vinculante 50: a norma que altera o prazo de recolhimento de obrigação tributária não se sujeita à anterioridade."
+  },
+  {
+   "t": "Sobre a vedação ao confisco e as multas tributárias, a jurisprudência do STF indica que:",
+   "o": [
+    "a vedação alcança apenas tributos, nunca multas",
+    "a multa moratória pode chegar a 100% do débito",
+    "a multa qualificada por fraude é limitada a 100% do débito, ou 150% em caso de reincidência",
+    "a Constituição fixa em 30% o teto de qualquer tributo",
+    "a multa qualificada por fraude não tem limite, por punir ato ilícito"
+   ],
+   "a": 2,
+   "c": "Tema 863: 100% na multa qualificada e até 150% na reincidência, até que haja lei complementar federal. Na multa moratória, o teto é de 20% (Tema 816). A Constituição não fixa percentual."
+  },
+  {
+   "t": "A União editou lei ordinária que concede isenção de ISS a empresas de tecnologia. A lei é:",
+   "o": [
+    "válida, pois a União legisla sobre normas gerais",
+    "inválida, pois ISS só pode ser isentado por decreto municipal",
+    "válida, se compensar a perda dos Municípios",
+    "válida, por promover o desenvolvimento regional",
+    "inválida, pois a União não pode isentar tributo de competência dos Municípios"
+   ],
+   "a": 4,
+   "c": "CF, art. 151, III: é a vedação da isenção heterônoma. O desenvolvimento regional justifica diferença apenas em tributos federais (art. 151, I)."
+  },
+  {
+   "t": "Durante o despacho aduaneiro, a fiscalização apurou, por arbitramento, diferença de tributo e condicionou o prosseguimento do despacho ao seu pagamento. Segundo o STF, a exigência é:",
+   "o": [
+    "inconstitucional, por ser sanção política",
+    "constitucional, pois o despacho pode ser vinculado ao recolhimento da diferença apurada",
+    "inconstitucional, por violar a liberdade de tráfego",
+    "constitucional, apenas se houver ordem judicial",
+    "inconstitucional, por ter efeito de confisco"
+   ],
+   "a": 1,
+   "c": "Tema 1042 do STF. Não confunda com a Súmula 323, que proíbe apreender mercadoria como meio de forçar o pagamento de tributo."
+  }
+ ]
+}
